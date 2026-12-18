@@ -1,0 +1,1039 @@
+Employee_ID,Full_Name,Gender,Department,Job_Title,Hire_Date,Salary,Performance_Score,Bonus_Pct,Work_Mode,Attrition_Status,Manager_Name
+EMP1692,John Zaki,male,hr,Talent Acquisition Lead,08-Aug-23,23700,2,1%,Remote,Active ,Dalia Nabil
+EMP1792,Ibrahim Soliman,Male,Sale,Business Development Rep,04-23-2012,"34,300",5,0.0,Hybrid,Active,peter wilson
+EMP1800,Mona Said,F,Analytics,Data Engineer,"June 6, 2019","68,900",2.0,0.05,Onsite,Terminated,N/A
+EMP1893,Nour Said,Female,operations,Logistics Supervisor,06/02/2025,"38,500",5,25,Hybrid ,Active,Dalia Nabil
+EMP1657,Youssef Smith,M,Finanse,Finance Manager ,2022-03-10,26100,4,20%,remote,-,Adel Khairy
+EMP1062,Omar Brown,M,Cust. Support,SUPPORT AGENT,2024-12-09,"20,800",2.0,500,hybrid,Terminated ,Dalia Nabil
+EMP1890,Heba Soliman,FEMALE,Sales,Sales Manager,2027-12-20,"EGP 22,000",3.8,0.0,Remote,Active,Noha Samir
+EMP1904,Fatma Ali,F ,n/a,DevOps Engineer,2021-13-45,61400,4,0.07,Onsite,Active,SAMEH RIZK
+EMP1253,Tarek Elsayed,Male,Human Resources,HR Specialist,10.04.2012,22400,3,0.15,REMOTE,Active,Hossam Fathy
+EMP1470,FATMA ALI,F,Operations,Operations Mgr,18/11/2020,,4,0%,REMOTE,Active,Noha  Samir
+EMP1077,  James Brown  ,male,Finance,Payroll Specialist,"December 23, 2012",32500,3,0.15,Onsite,Terminated,Tamer Awad
+EMP1662,KARIM GAMAL,M,Analytics,Data Analyst,2018-11-04,"EGP 68,000",0,20%,Remote,Active,NA
+EMP1886,James  Zaki,M,Data & Analytics,Data Engineer,16/02/2019,63000,2,0,Onsite,Active, Walid Maher 
+EMP1011,Fatma Elsayed,Unknown,Marketing,Content Strategist,21/05/2023,41300,4/5,None, remote,Active,GHADA ASHRAF
+EMP-1493,HANA FAHMY,Female,Information Technology,Systems Administrator,2012-04-05,30500,1,7,hybrid,Active,Sameh Rizk
+EMP1500,Mostafa Soliman,M,Sales ,Account Manager,2023-05-04,$703,4/5,0.13,remote,Active ,Walid Maher
+EMP1112,Rania Ali,Female,data & analytics,Data Analyst,14/04/2019,37900,5,33.0 %,hybrid,Resigned,DALIA NABIL
+EMP1771,Karim Smith,Male,human resources,Recruiter,04-06-2022,"EGP 29,800",3,20.0 %,Hybrid ,Active,Sameh Rizk
+EMP1623,JOHN IBRAHIM,M,Customer Support,Customer Success Manager,06-Oct-24,"14,300",4,0.13,Onsite,resigned,marwa lotfy
+EMP1269,Amr Hassan,,Data & Analytics, BI Developer,"October 4, 2022",50600,3,0.12,Onsite,Active,HOSSAM FATHY
+EMP1203,  Tarek Nasser  ,M,CUSTOMER SUPPORT,Customer Success Manager,16/01/2013,26900,4,0.13,Hybrid,Active ,Hossam Fathy
+EMP1569,Daniel Kamel,M ,Sale,Sales Executive,2012-06-03,"39,100",4,0.0,Remote,Active,Tamer Awad
+EMP1068,Mary Abdelrahman,F,Mktg,Marketing Specialist,NA,"EGP 24,200",4,0%,Hybrid,RESIGNED,LINDA CARTER
+EMP1742,michael brown,M,Data & Analytics,NULL,23.07.2022,"€1,421",NULL,0.15,Remote,resigned,Rasha Helmy
+EMP1150,Dina Zaki,F,Marketting,Content Strategist,10-16-2018,31800,7,3.0 %,Hybrid,terminated,Sameh Rizk
+EMP1495,  Emma Khalil  ,F,IT,DevOps Engineer,23/07/2025,24700,3,8,Hybrid,Active,Adel Khairy
+EMP1678,Dina Adel,Female,operations,Operations Coordinator,12-31-2014,€942,1,7,NA,RESIGNED,Tamer Awad
+EMP1304,Robert Brown,M,operations,Logistics Supervisor,07-27-2012,-31300,5,17,ONSITE,Active, Marwa Lotfy 
+EMP1839,Robert Farouk,Male,I.T.,Software Engineer,"November 21, 2020",null,Good,27%,Hybrid ,Y,Walid Maher
+EMP1448,Hassan Zaki,Male,Information Technology,Systems Administrator ,02-05-2015,794000,4,0.07,Onsite,Terminated, Sameh Rizk 
+EMP1171,Nadine Soliman,FEMALE,Fin.,,2019-03-16,31800.00,2,1%,In Office,Active,Peter Wilson
+EMP1223,Hassan Nasser,male,MARKETING,Marketing Specialist,12/12/2024,1,4,7%,Onsite ,Active,rasha helmy
+EMP1173,John Fahmy,M,Customer Support,Helpdesk Technician,2015-01-04,Negotiable,Excellent,8%,Remote,Active,MARWA LOTFY
+EMP1466,James Elsayed,N/A,Sales ,Business Development Rep,25/07/2025,"EGP 46,400",5,0.17,Onsite,Active,Noha Samir
+EMP1727,MAHMOUD FAHMY,male,Sales,Business Development Rep,10-11-2015,21100,4,N/A,remote,Active,Sameh Rizk
+EMP1109,Mostafa Morsi,Male,CUSTOMER SUPPORT,Customer Success Manager,07/01/2013,NULL,5,150,Remote,N/A,Ghada Ashraf
+EMP1485,Sherif Ali,Male,Data & Analytics,Data Analyst ,23-Apr-19,51000,2,0.07,Hybrid,Active,Linda Carter
+EMP1511,  Mary Mansour  ,Female,it,Software Engineer ,2018-03-21,57100,3,12,Remote,Active,Walid Maher
+EMP1867,michael adel,Male,Data & Analytics,Data Engineer,03/03/2012,72500,4,13.0 %,Onsite,Resigned,Walid Maher
+EMP1056,Yasmin Abdelrahman,F,Marketing,Marketing Specialist ,03/08/2023,"43,300",3.3,0.1,Onsite,Y, Ghada Ashraf 
+EMP-1097,AHMED JOHNSON,Unknown,Finance,Finance Manager,"May 9, 2012",€869,2,0.1,Hybrid,ACTIVE,Dalia Nabil
+EMP1405,Nadine Adel,F,,SEO Analyst,11-Jan-15,44900.00,4,0.07,HYBRID,Active,Tamer Awad
+EMP1063,Youssef Salem,male,data & analytics,Sr. Data Analyst,"September 20, 2023",44800,5,0.17,hybrid,Terminated,NA
+EMP1883,Sophia Hassan,F,Sales,Account  Manager,2019-03-28,29700,2,0.05,Remote,Active,NOHA SAMIR
+EMP1589,ibrahim ali,M, Finance,Finance Manager,2023-02-21,37300,4,0.16,remote,Active,Noha  Samir
+EMP1872,Ahmed Abdelrahman,M,Sales,Business Development Rep,2012-07-26,38000 EGP,2.0,13%,hybrid,Active,Noha Samir
+EMP1474,ali taylor,M,Sales,Business Development Rep,NULL,285000,4,13,remote,Active,Sameh  Rizk
+EMP1400,  Hana Farouk  ,Unknown,operations,Procurement Officer,25/09/2025,29400,4,0.03,Remote,Active ,Ghada Ashraf
+EMP-1528,Khaled Zaki,,Finance,finance manager,03-10-2013,29300,4/5,0.27,Onsite,Active,Tamer Awad
+EMP1533,  Michael Mansour  ,Unknown,Finance,Finance Manager,2014-11-08,22600,3,0.10,REMOTE,ACTIVE,Rasha Helmy
+EMP1095,Mohamed Smith,M,FINANCE,Financial Analyst,2024-08-30,29700,4,11,Hybrid,Active,Ghada Ashraf
+EMP-1614,Sara Ali,Female,human resources,HR Specialist,2019-06-19,"EGP 38,200",6,12%,Hybrid,resigned,Linda Carter
+EMP1403,OMAR SOLIMAN,Male,Human Resources,HR Specialist,"November 26, 2020",27100,5,0.03,Onsite,Active,Dalia Nabil
+EMP1828,NOUR SOLIMAN,Female,IT,software engineer,2017-01-13,32100,,0.2,Remote,Active,Dalia Nabil
+EMP1611,nadine brown,F ,IT,DevOps Engineer,"August 19, 2016",49300,NULL,0.17,Hybrid,Active,ADEL KHAIRY
+EMP1146,michael hegazy,Male,Fin.,Accountant,04/07/2016,942000,3,20%,remote,Active, Linda Carter 
+EMP1075,David Nasser,M,it,SOFTWARE ENGINEER,2018-03-13,N/A,4,16,Hybrid,Current,Hossam Fathy
+EMP-1648,  Rania Hegazy  ,Female,Info Tech,null,19-Dec-17,41600,4,0.16,Hybrid,ACTIVE, Sameh Rizk 
+EMP1094,Mona Brown,N/A,Mktg,Content Strategist,27/09/2014,43400,4,0.03,hybrid,Current,tamer awad
+EMP1428,Amr Abdelrahman,Male,Customer Support,customer success manager,01-25-2019,19700,5,0.2,onsite,Active, Adel Khairy 
+EMP1642,Laila Abdelrahman,F,Finance,Finance Manager,12-07-2013,42300,2.0,5,Remote,Active,Dalia Nabil
+EMP1676,Mona Farouk,F,sales,Sales Manager,01-04-2014,29000 EGP,2.1,3%,HYBRID,Active,Walid Maher
+EMP1055,Heba Khalil,,Customer Support,Helpdesk Technician,07-18-2019,null,4,0.07,Onsite,Active ,Walid Maher
+EMP1436,John Mahmoud,male,Customer Support,Support Agent,17.04.2024,$590,2,0.1,Hybrid ,ACTIVE,Sameh Rizk
+EMP1917,Hana Taylor,F,Finanse,Finance Manager,31/02/2020,"25,500",3,0.2,hybrid,Active,-
+EMP1346,SHERIF FAROUK,Male,Analytics,Data Engineer ,2014-01-23,"EGP 43,800",5,20,Onsite,Active ,Ghada
+EMP1476,Mary Said,FEMALE,Sales,Account Manager,07-Aug-16, ,3,2,Remote,Active ,Hossam Fathy
+EMP1118,Olivia Salem,F,Human Resources,Talent Acquisition Lead,"October 27, 2024","29,700",3,0.2,Hybrid ,active,Hossam Fathy
+EMP1067,HEBA ALI,?,Customer Support,Customer Success Manager,01-10-2021,27600,3,0.2,Onsite,Active,Hossam Fathy
+EMP1149,SHERIF SAID,M,Marketing,content strategist,19/08/2015,25900,4,16,HYBRID,Resigned,Dalia  Nabil
+EMP1911,"Mary
+Brown",Female,Data & Analytics,BI Developer,12-08-2018,"€1,169",3,12.0 %,Hybrid,Active,Rasha Helmy
+EMP1710,Yasmin Fahmy,Female,Mktg,Content Strategist,19/07/2025,0,5,0.17,Remote,Active,Walid Maher
+EMP1753,Hassan Ibrahim,male,IT,Systems Administrator,25/10/2017,73700,4,0.27,Hybrid,Resigned,Dalia Nabil
+EMP-1103,James Salem,Male,Operations,operations coordinator,"March 19, 2021",25100,4,-5,Hybrid,Active,Walid Maher
+EMP1052,Dina Mahmoud,,Finance,ACCOUNTANT,2018-10-06,49800,11,-5,Hybrid,Resigned,NA
+EMP1936,Mohamed Said,M,Human Resources, Recruiter,2021-02-24,28000,n/a,16%,Remote,ACTIVE,MARWA LOTFY
+EMP1453,Hassan Mahmoud,male,IT,DevOps Engineer,11-02-2025,45300,3,20,Remote,Active,Hossam Fathy
+EMP1131,Ali Nasser,Male,n/a,DevOps Engineer ,2014-06-29,57000.00,0,2,Remote,Active, Tamer Awad 
+EMP1263,Omar Kamel,male,Finance,Finance Manager,20/11/2020,99999999,4,13%,Remote,Active,Adel Khairy
+EMP1102,"Said, Emma",F,Customer Support,Support Agent,"January 17, 2014",24500,Outstanding,0.01,Hybrid,Active ,Sameh Rizk
+EMP1122,  Hana Abdelrahman  ,F,sales,SALES MANAGER,"July 14, 2024",28600,excellent,0.07,Hybrid,active,Marwa Lotfy
+EMP1166,Jana Johnson,F,Marketing,SEO Analyst,2016-04-24,"$1,466",3,0.1,Remote,Terminated,Walid Maher
+EMP1426,Hassan Hegazy,M,SALES, Sales Executive,03-07-2017,"EGP 32,100",2/5,5,hybrid,Active,Sameh Rizk
+EMP1579,Sophia Johnson,FEMALE,Customer Support,Helpdesk Technician,2022-11-13,Confidential,2,13%,Remote,Active,RASHA HELMY
+EMP1012,Michael Farouk,male,Human Resorces,Recruiter,12-16-2022,16400,Needs Improvement,17,NA,Active,Linda Carter
+EMP1127,Ali Ibrahim,Male,Customer Support,customer success manager,08/06/2024,"27,300",4, ,Onsite,Active,Sameh Rizk
+emp1687,Daniel Mahmoud,Male,Finance,Financial Analyst,09-09-2015,32800,2,0.01,Remote,Active ,Hossam Fathy
+EMP1868,Aya Morsi,F,Finance,Accountant,2021/04/19,$756,1,4,hybrid,Resigned,Linda Carter
+EMP1472,  Sherif Fahmy  ,M,Operations,Operations Coordinator,02.09.2016,29500,3.5,0.12,remote,Terminated, Walid Maher 
+EMP1100,Ali Abdelrahman,M,Operations,procurement officer,25/05/2025,"28,500",3,15%,Remote,Resigned,Dalia Nabil
+EMP1114,SHERIF ZAKI,Other,Sale,account manager,02/11/2019,28000,5,0.08,remote,Active,walid maher
+EMP1025,,male,NULL,Finance Manager,2014/12/21,-,5,0.13,Onsite,Active,Rasha  Helmy
+EMP1440,Youssef Elsayed,N/A,Human Resorces,HR Mgr,2015-04-24,See contract,4,0.00,Onsite,Active ,Dalia
+EMP1406,Reem  Zaki,FEMALE,Mktg,Digital Marketing Manager,10-20-2022,30100,4,0.27,Onsite,Active,Walid Maher
+EMP1595,Daniel Mansour,M,Mktg,Content Strategist,"October 1, 2017",33600,3.0,0.08,REMOTE,Active,Hossam Fathy
+EMP1866,  Khaled Hegazy  ,M,Human  Resources,recruiter,2021-06-07,"21,800",4,,remote,Active,Rasha Helmy
+EMP1148,  Karim Smith  ,M,Sales ,Business Development Rep,13/06/2022,"36,100",3,0.05,Remote,Active,Hossam
+emp1072,Amira Soliman,Female,Customer Support, Support Agent,2016-07-25,"EGP 16,200",2.2,7,Onsite,Resign, Rasha Helmy 
+EMP1437,jana nasser,F,Customer Support,Helpdesk Technician,TBD,15300,4,0.11,Work from Home,ACTIVE,N/A
+EMP1817,Mostafa Ibrahim,M,IT,it support specialist,25.12.2014,38500,4,11%,Remote,Active ,hossam fathy
+EMP1123,Daniel Hegazy,M,operations,Operations  Coordinator,18-Feb-20,$813,5,0.20,ONSITE,ACTIVE,Sameh Rizk
+emp1452,Nadine Soliman,F,IT,Systems Administrator,02-May-16,37100,3,0.0,Onsite,Terminated,Ghada Ashraf
+EMP1164,James Kamel,Male,Sales,Account Manager ,06-04-2012,30000,n/a,15,Hybrid,ACTIVE,
+EMP1004,Jana Ali,Unknown,Data and Analytics,Data Analyst,19-May-24,-42100,4,None,hybrid,Active, Dalia Nabil 
+EMP1499,Laila Ibrahim,F,Marketing,Digital Marketing Manager,"May 18, 2013",Confidential,3,0.0,Hybrid,Terminated,Marwa Lotfy
+EMP1744,Rania Brown,F,Customer Support,Support Agent,2019-06-22,14500.00,3,5%,REMOTE,1,Peter Wilson
+EMP1787,Jana Mansour,Unknown,Sales ,Sales Executive,30/10/2015,$913,4.0,7,Onsite,Resigned,Tamer Awad
+EMP1543,Tarek Smith,M,Operations,operations manager,18/04/2023,31900,3.0,2%,Onsite,ACTIVE,Rasha Helmy
+ EMP1644 ,Omar Smith,male,Data & Analytics,Data Analyst,"November 7, 2025",39900,3,20,Onsite,Terminated, 
+EMP1059,Hassan Nasser,male,customer support,Customer Success Manager,22/03/2025,29200,0,0.1,Remote,resigned,Walid Maher
+EMP1194,"Yasmin
+Johnson",F,Customer Support,Helpdesk Technician,2014-03-18,€721,4,None,Remote,n/a,Adel Khairy
+EMP1071,Yasmin Smith,F,sales,Business Development Rep,07-17-2023,41000,1,0.07,Onsite ,Active,Peter Wilson
+EMP1115,Mahmoud Abdelrahman,M,Info Tech,Software Engineer,12-22-2015,"69,300",4,27%,Hybrid,Active,Rasha Helmy
+EMP1136,"Mostafa
+Nasser",M ,Human Resorces,HR  Manager,12-09-2012,23500,3,0.15,Hybrid,Active,Hossam Fathy
+EMP1220,Heba Nasser,F,CUSTOMER SUPPORT,Customer Success Manager,05-Sep-22,13800,4/5,27,Onsite,Active ,HOSSAM FATHY
+EMP1704,Dina Elsayed,F,Sales,Business Development Rep,16/10/2025,20600,3,12,Onsite,Active,Sameh Rizk
+EMP1370,"Karim
+Zaki",Male,human resources,HR Manager ,04-03-2013,$696,Average,0.25,Hybrid,Terminated,Tamer Awad
+EMP1562,Olivia  Taylor,Female,Marketing,SEO Analyst,2014-09-06,"EGP 26,800",4,0.0 %,Onsite ,Y,Hossam Fathy
+EMP1865,Rania Kamel,Female,Sales,Sales Executive,2027-11-11,21600,2.7,5,Remote,Y,Linda Carter
+EMP1884,Hana Smith,Female,Sale,Sales Executive,22.02.2019,36300,NULL,11,Onsite,Active,Noha Samir
+EMP01296,Mona Hegazy,F,IT,Software Engineer,"December 23, 2018",,3,0%,Remote,Active,Ghada Ashraf
+EMP1708,Emma Soliman,F,Operations,Operations Manager,07-29-2020,"EGP 16,900",3,0.1,Hybrid,ACTIVE,Dalia Nabil
+EMP1634,  Sophia Fahmy  ,F,Sales,account manager,01-11-2015,"17,600",2,0,hybrid,N/A,Hossam Fathy
+EMP1719,Nadine Farouk,Female,Marketting,CONTENT STRATEGIST,09.04.2023,34400,3,8,REMOTE,Terminated,Rasha Helmy
+EMP1494,Karim Zaki,M,Data & Analytics,Data Engineer,2025-07-22,71500 EGP,1.6,0.27,Hybrid,Active,Rasha Helmy
+EMP1314,nadine johnson,Other,Finance,Financial Analyst,17-Jan-21,"21,600",3,0.05,Remote,Active,Linda Carter
+EMP1541,Sherif Morsi,M,Operation,operations coordinator,28/06/2014,25700,3,0.0,Onsite,active,Tamer Awad
+EMP1887,Nour Ali,F,CUSTOMER SUPPORT,Support Team Lead,2025-06-27,338000,,0,Onsite,Current, 
+EMP1910,  Emma Nasser  ,F,sales,Account Manager,21/06/2020,"EGP 34,900",5,0.33,Hybrid,Active,Tamer Awad
+emp1724,Aya Adel,Female,IT,IT Support Specialist ,2016-08-25,45900,3,2%,Hybrid,Active,MARWA LOTFY
+EMP1593,Sherif Farouk,Male,CUSTOMER SUPPORT,SUPPORT TEAM LEAD,25/06/2022,"EGP 16,200",4,20%,hybrid,Active,HOSSAM FATHY
+EMP1070,MARY MORSI,F,Sales,Account Manager,25/05/2019,29300,3,15,Hybrid,Active,Dalia Nabil
+EMP1712,Ibrahim Khalil,Male,Customer Service,helpdesk technician,31/02/2020,23600,3,0.08,Onsite ,Active,marwa lotfy
+EMP1008,HANA MANSOUR,Female,it,Systems Administrator,2024-08-03,47100,4,0.20,Hybrid ,Active,GHADA ASHRAF
+EMP1038,Heba Adel,Female,Customer Support,Support Team Lead,2023-06-19,1,5,None,Hybrid,Yes,Peter Wilson
+EMP1208,David Smith,M,OPERATIONS,Operations Coordinator,2014/01/19,"EGP 15,300",Needs Improvement,0.12,Onsite ,ACTIVE,Dalia Nabil
+EMP1882,Dina Gamal,F,Ops,Operations Manager,1970-01-01,26900,5,17,Hybrid,Active,Linda Carter
+EMP1044,Hassan Mahmoud,Male,data & analytics,NULL,03/06/2019,50500,Poor,0.08,ONSITE,Active,LINDA CARTER
+EMP1714,Mary Khalil,Female, Data & Analytics,Data Engineer,NULL,60100,4,0.13,onsite,Active,Linda Carter
+EMP1225,Mostafa Abdelrahman,N/A,sales,Account Manager,2019-01-09,Negotiable,3,NULL,onsite,Active, Peter Wilson 
+EMP1735,Robert Gamal,M,Customer Support,Helpdesk Technician,"June 18, 2023",21000,3,0,Remote,Active,Dalia Nabil
+EMP1167,Dina Kamel,Female,Cust. Support,Customer Success Manager,NULL,17100.00,5,17%,Onsite,Active,Tamer  Awad
+EMP1290,Karim Abdelrahman,Male,MARKETING,Digital Marketing Manager,02/07/2013,20700,3/5,0.12,Onsite ,Current,Hossam Fathy
+EMP1033,david smith,M,marketing,Marketing Specialist ,2018-04-05,See contract,3,0.12,Remote,NULL, Walid Maher 
+EMP1129,David Hegazy,male,Operations,logistics supervisor,2020/08/29,45900,3,0%,Onsite,Resigned , Marwa Lotfy 
+EMP1169,Dina Nasser,Female, Marketing,Digital Marketing Manager ,29/01/2015,21300,4,11,Remote,Active,Peter  Wilson
+EMP1736,Salma Elsayed,F,data & analytics,senior data analyst,25/11/2025,33400,3.7,13,Onsite,Active ,Adel Khairy
+EMP-1121,Rania Mansour,F,IT,IT Support Specialist,10-29-2013,48700,4.8,0.08,Hybrid ,Terminated,Marwa Lotfy
+EMP1104,emma ali,F,Finance,Financial Analyst,2022-10-25,"30,200",2.0,8,Remote,Active,Linda Carter
+EMP1032,"Ibrahim, David",Unknown,customer support,Support Team Lead,2016-06-22,24100,3,1.5,Remote,Current,Tamer Awad
+EMP1372,james farouk,M,Marketting,Content Strategist,2027-03-24,"EGP 41,800",3.0,0.02,Remote,Active,Sameh Rizk
+EMP1065,Daniel Adel,Male,Customer Service,Customer Success Manager,24/09/2012,15800,4,0.27,Remote,Active,WALID MAHER
+EMP1305,JAMES KAMEL,male,Finance,Finance Manager,26/12/2016,"43,000",4,0.27,Hybrid,Active,Walid  Maher
+EMP1173,John Fehmy,M,Customer Support,Helpdesk Technician,2015-01-04,Negotiable,Excellent,8%,Remote,Active,MARWA LOTFY
+EMP1879,"Ali
+Mansour",Male,Customer Support,Support Team Lead,01-23-2014,17100,3.0,0.1,Onsite,active,Rasha Helmy
+EMP1411,John Hassan,M,it,Software Engineer,2023-12-31,26700,5,0.17,ONSITE,1,Rasha Helmy
+EMP1903,Sophia Brown,F,SALES,Account Manager,2018-01-06,31200,2,0.05,Onsite ,Active,Marwa Lotfy
+EMP1666,Jana Zaki,Female,Sale,Sales Executive,2016-04-25,47900,3.0,0%,Hybrid,Active,Rasha Helmy
+EMP1175,Aya  Hegazy,Female,operations,Operations Coordinator,12-27-2020,31600.00,2,3,Onsite,Active,Ghada Ashraf
+EMP1805,  Hassan Gamal  ,M,-,Systems Administrator ,"September 13, 2014",Negotiable,1,0.03,Remote,ACTIVE,Linda Carter
+EMP1098,Heba Johnson,Female,Sale,Business Development Rep,31/02/2020,"EGP 25,300",4,0.13,Onsite,Active,Hossam Fathy
+EMP1664,Karim Hegazy,Male,CUSTOMER SUPPORT,Helpdesk Technician ,01-26-2022,14700,4,0.03,hybrid, ,Adel Khairy
+EMP1358,,Male,Sale,account manager,16/02/2019,31000.00,3,0.10,HYBRID,Active,Linda Carter
+EMP1006,Sara Abdelrahman,F,Info Tech,SYSTEMS ADMINISTRATOR,31-Aug-15,44400,3,0.08,Hybrid,Active,Hossam Fathy
+EMP1830,Amira Fahmy,F,Operations,operations coordinator,29/01/2018,"39,800",4,13,Hybrid,Resigned,Hossam Fathy
+EMP1327,Ahmed Zaki,M,IT,DevOps Engineer,"February 13, 2023","EGP 62,500",2,0.13,Onsite,Active,Walid Maher
+EMP1229,Amr Fahmy,M,I.T.,DevOps Engineer ,2024-09-07,55400.00,11,0.03,Hybrid ,active,Peter Wilson
+EMP1462,Amr Mansour,Male,NULL,Accountant,"February 23, 2016",0,4,0.0 %,REMOTE,Resigned, Tamer Awad 
+EMP1107,Heba Smith,Female,Information Technology,IT  Support Specialist,27-Dec-18,54400,GOOD,0.03,Remote,Active ,Linda Carter
+EMP1496,  Mona Ibrahim  ,F,Customer Service,Customer Success Mgr,16/07/2014,201000,5,0.03,Remote,Active,Peter Wilson
+EMP1242,DAVID SAID,?,IT,Software Engineer,"November 24, 2023",47900,GOOD,0.07,Onsite,Active,Ghada Ashraf
+EMP1558,,Unknown,data & analytics,Data Analyst,24/02/2012,"EGP 45,800",5,,remote,Active,Marwa Lotfy
+EMP1824,Youssef Hassan,M,H.R.,HR Manager,2017-07-27,32600,3,1.5,Remote ,Terminated,Dalia
+EMP01934,John Ali,male,Customer Support,Helpdesk Technician,27.12.2014,"EGP 30,100",3,-,Remote ,Active,
+EMP1918,Karim Hegazy,Male,Cust. Support,-,20/04/2023,-27300,4/5,0.27,Onsite,Active ,ADEL KHAIRY
+EMP1672,ALI IBRAHIM,male,OPERATIONS,Procurement Officer,28-May-24,261000,3,15%,Hybrid,ACTIVE, Hossam Fathy 
+EMP1301,AMIRA FAHMY,F, Marketing,SEO Analyst,11-Jun-20,38700,3,8%,Onsite ,Active,Peter Wilson
+EMP1204,John Hassan,male,Fin.,Financial Analyst,12-06-2020,54500 EGP,3,8%,Hybrid,Resigned,Adel Khairy
+EMP-1152,  Amira Zaki  ,Female,Human Resources,Talent Acquisition Lead,27-Mar-24,23100,5.0,33.0 %,Remote,Attrited,Tamer Awad
+EMP1914,Emma Morsi,F,Human Resorces,HR Specialist,NA,-20300,4,7,Remote,Active, Sameh Rizk 
+EMP1776,Ahmed Gamal,M,Customer Support,Customer Success Manager,02-13-2014,23700,2,0.13,Hybrid,NA,Walid  Maher
+EMP1385,Robert Nasser,M,Customer Service,Helpdesk Technician,11-22-2024,"10,800",2,-,Hybrid,ACTIVE,Walid Maher
+EMP1490,Olivia Morsi,F,MARKETING,SEO ANALYST,21/09/2019,47100,3,0.15,remote,Resigned ,Hossam Fathy
+EMP1254,,F,Fin.,Payroll Specialist,2019-03-05,31400,2,0.08,Remote,Active,HOSSAM FATHY
+EMP1084,Khaled Johnson,Male,marketing,seo analyst,"August 10, 2017",-28400,3,0.15,ONSITE,Yes,Adel Khairy
+EMP1538,Michael Fahmy,M,Finanse,Accountant,10/05/2012,36600,3,n/a,Hybrid,Active,Hossam Fathy
+EMP1524,Khaled Khalil,M,Human Resorces,HR Manager ,29-Mar-14,33100,4,0.2,WFH,Active,Rasha Helmy
+EMP1278,"Khalil, Amira",Female,Sale,BUSINESS DEVELOPMENT REP,2015-02-26,27600,2,8%,Onsite,active,Dalia
+EMP1920,Robert Salem,M,MARKETING,Marketing Specialist,2020-10-21,21800,4,0.27,Hybrid,Active,Hossam Fathy
+EMP1612,Daniel Said,Male,Human Resources,Recruiter,2017/11/14,€672,3,0.08,Work from Home,Active,Tamer Awad
+EMP-1200,Laila Ali,,SALES,Account Mgr,2017-05-28, ,Average,0.12,Onsite,Resigned,DALIA NABIL
+EMP1117,Mostafa Adel,Other,CUSTOMER SUPPORT,Support  Agent,2013-04-11,17400 EGP,3,2%,Hybrid,Active,Adel Khairy
+ EMP1660 ,HASSAN ADEL,Male,Customer Support,Support Agent,08/07/2015,27600,3,2,HYBRID,resigned,DALIA NABIL
+emp1243,daniel abdelrahman,M,,-,11/12/2013,26100 EGP,2,1,Hybrid,Active,Noha  Samir
+EMP1286,Yasmin Mahmoud,Unknown,N/A,Sr. Data Analyst,27-Apr-20,"€2,051",3,0.20,Remote ,Active,Rasha Helmy
+EMP1542,AMR KAMEL,M,Finance,Financial Analyst,2019-07-06,"30,600",2,0.13,HYBRID,Resigned,null
+EMP1141,Reem Elsayed,F,IT,Software Engineer ,2015-03-15,61100,4,0.27,Remote ,Active,Ghada Ashraf
+EMP1202,Mona Zaki,F,Human Resorces,HR Manager,08/11/2013,€809,3,0.12,Hybrid,Terminated,Dalia Nabil
+EMP1224,,M,CUSTOMER SUPPORT,Customer Success Manager,22/05/2025,$586,3,0.02,Onsite ,Active,Rasha Helmy
+EMP1381,Robert Ibrahim,M,Data & Analytics,Data Engineer,2025/10/08,"55,100",3,0.0,Remote,Active,RASHA HELMY
+EMP1762,Youssef Taylor,M,Human Resorces,HR Manager ,28/04/2019,36900,4,11%,Hybrid,1,Rasha Helmy
+EMP1421,Yasmin Salem,Female,Ops,Procurement Officer,2012-01-06,34500,3,0.05,,Active,Noha Samir
+emp1013,OMAR ELSAYED,Male,CUSTOMER SUPPORT,Support Agent,2023-12-12,23100,2,0.13,HYBRID,1,Peter Wilson
+EMP1557,aya adel,F,Marketing,Content Strategist,2021/07/04,347000,3,2%,REMOTE,Active,Rasha Helmy
+EMP1440,Youssef Elsayed,N/A,Human Resorces,HR Mgr,2015-04-24,See contract,4,0.00,Onsite,Active ,Dalia
+EMP1699,Karim Fahmy,Male,NA,Support Team Lead,02-18-2025,"26,600",3,0%,REMOTE,Current,SAMEH RIZK
+EMP1069,Mahmoud Soliman,Male,n/a,Customer Success Manager,"January 26, 2016",31000,3.0,0.2,REMOTE,,Adel Khairy
+EMP1600,Karim Ali,Male,IT,SYSTEMS ADMINISTRATOR,2018/02/27,43700,3,0.0,Onsite,Active,Marwa Lotfy
+EMP1544,  Ibrahim Kamel  ,?,Marketing,SEO Analyst,03-Apr-20,36900,5,3.0 %,Remote,Resigned, Rasha Helmy 
+EMP1616,Mery Adel,F,I.T.,Software  Engineer,2019-02-12,53900,3,0.10,remote,Active,SAMEH RIZK
+EMP1912,Rania Ali,F,HR,TALENT ACQUISITION LEAD,04-20-2015,26100.00,n/a, ,hybrid,Active,Sameh Rizk
+EMP-1713,Dina Adel,F,Customer Support,Support Agent ,27/05/2020,"EGP 14,500",4,0.13,Hybrid,Active,Tamer Awad
+EMP1749,Sophia  Kamel,Female,Sales,Account Manager,26.06.2021,23900,-,NA,Hybrid,null,Tamer  Awad
+EMP1622,david johnson,Male,Sales ,Sales Manager,"June 13, 2015",18700,3,N/A,Onsite,1,Walid Maher
+EMP1016,  Sara Hegazy  ,FEMALE,Finance,Finance Manager,20/11/2022,29900,2,0.13,remote,Resigned,ADEL KHAIRY
+EMP1323,SOPHIA KAMEL,F,Customer Support,Helpdesk Technician,09-28-2015,"EGP 14,100",4.0,0,Remote,Y,Linda Carter
+EMP1010,Reem  Mansour,Female,Human Resources, HR Specialist,2024/01/16,32100,4,16,Remote,Active,Sameh
+EMP1898,Laila Morsi,F, Marketing, Marketing Specialist,2015-04-21,28500,2,1,Remote,Active,Rasha  Helmy
+EMP1549,Michael Fahmy,Male,Customer Support, Support Team Lead,15/11/2025,-26900,4,0.13,Remote,TERMINATED,Marwa Lotfy
+EMP1245,Dina Hegazy,Female,Finance,payroll specialist,2018-08-18,,4,0.11,Onsite,Active,Ghada Ashraf
+EMP1517,Mahmoud Salem,M,Human Resources,Talent Acquisition Lead ,04-13-2016,23300,3,0.02,Hybrid,Active,Rasha Helmy
+EMP1793,Salma Elsayed,,HR,TALENT ACQUISITION LEAD,12/10/2015,"30,200",5,13,Remote ,Active,Sameh Rizk
+EMP1362,  Jana Salem  ,F,Cust. Support,Support Team Lead,03-15-2020,17700 EGP,5,17,Remote,Active,Peter Wilson
+EMP1741,  Daniel Farouk  ,M,Finance,Finance Manager ,26/05/2018,"39,400",5,13.0 %,ONSITE,Resigned,Rasha Helmy
+EMP1937,Dina Nasser,FEMALE,Customer Support,Customer Success Manager ,2019/12/30,"20,600",3,0.05,remote,Active,Tamer Awad
+EMP1165,Mona Kamel,Female,IT,Systems Administrator,30/07/2024,40100,4,0.2,Onsite ,Terminated,Rasha Helmy
+EMP1811,J@mes Zaki,?,Finance,Financial Analyst,30/12/2021,"$1,810",Needs Improvement,0.08,onsite,Active,Ghada Ashraf
+EMP1560,SALMA HASSAN,Female,Human Resources,HR Mgr,21/11/2017,23300.00,4,0.27,remote,active,-
+EMP1707,Mostafa Adel,Male,Ops,logistics supervisor,04-Feb-25,17800,3,0.12,Onsite,Active,NULL
+EMP1064,Robert Elsayed,Unknown,Sales,ACCOUNT MANAGER,2016-09-24,26300,2.0,0.05,Remote,Active,SAMEH RIZK
+EMP1051,robert abdelrahman,male,Sales,Account Manager,23/12/2018,NA,1.2,3,Hybrid ,Active,Adel Khairy
+EMP1481,,Male,Data & Analytics,n/a,2025/05/15,68200,4,0.27,Hybrid,Active,Noha Samir
+EMP1103,James Salem,Male,Operations,operations coordinator,"March 19, 2021",25100,4,-5,Hybrid,Active,Walid Maher
+emp1825,sara nasser,F, ,DevOps Engineer,"August 15, 2024",64100,4,0.13,ONSITE,ACTIVE,Ghada Ashraf
+EMP1354,Ibrahim Farouk,Male,finance ,Financial Analyst,08/10/2020,47300,4,13,Hybrid,Active,Tamer Awad
+EMP1798,karim morsi,Male,Marketting, Content Strategist,2022-07-22,$906,3,15,On-site,Active,Walid Maher
+EMP1554,Fatma Brown,F,FINANCE,Payroll Spec.,NULL,$860,2,0.05,Hybrid ,Active,WALID MAHER
+EMP1512,  Khaled Mahmoud  ,M,Customer Support,Support Team Lead,1970-01-01,"EGP 17,700",4,3%,Remote,n/a, Adel Khairy 
+EMP1275,Youssef Hegazy,Male,Operations,Operations Coordinator ,2020-05-18,"EGP 32,500",4,3.0 %,ONSITE,Active ,Sameh Rizk
+EMP1232,Robert  Said,male,finance ,Financial Analyst,01.05.2013,39200,3,5,Onsite ,Terminated,Walid Maher
+EMP1121,Rania Mansour,F,IT,IT Support Specialist,10-29-2013,48700,4.8,0.08,Hybrid ,Terminated,Marwa Lotfy
+emp1318,Nour Ali,Unknown,customer support, Support Team Lead,"August 28, 2025",15400,3,0.08,Onsite,Active,walid maher
+EMP1566,Hassan Said,male,Fin.,Financial Analyst,07-12-2024,-,4,3,onsite,Active,Dalia Nabil
+EMP1132,sara ali,F, Customer Support,Support Agent,23/07/2023,"20,000",4,0.13,Onsite,Active,Noha Samir
+EMP1528,Khaled Zaki,,Finance,finance manager,03-10-2013,29300,4/5,0.27,Onsite,Active,Tamer Awad
+EMP1465,Mostafa Soliman,M,Info Tech,software engineer,26.02.2018,"EGP 40,300",3,0.08,Hybrid,Active,Hossam Fathy
+EMP1767,Ibrahim Morsi,male,Customer Service,Support Team Lead,28/06/2025,16400,4,0,Hybrid,ACTIVE,Peter Wilson
+EMP1674,karim johnson,male,IT,Systems Administrator,2024-01-21,69400.00,5,33,Remote,Active,Rasha Helmy
+EMP1414,"Brown, Tarek",M, Customer Support,Support Team Lead,01/10/2012,$513,4,0.03,Hybrid,Active,Ghada Ashraf
+EMP1633,Ahmed Farouk,M,Customer Support,Helpdesk Technician,,€766,5,0.33,Onsite,Active,Linda Carter
+EMP1480,"Mahmoud
+Mahmoud",M,Marketting, Digital Marketing Manager,2024/02/15,28200,2,0.13,hybrid,Active,adel khairy
+EMP1014,Dina Salem,Female,Finance,Finance Manager,12/12/2020,62300,4/5,0.27,Hybrid,Active,GHADA ASHRAF
+EMP1379,Hana Morsi,Unknown,Sales,-,06-Jan-22,39400,5,0.03,null,Active,Noha Samir
+EMP1902,Tarek Ali,Male,Human Resources,HR Specialist,25/11/2024,22800,2,0.01,Onsite,Active,linda carter
+EMP1297,  Tarek Ibrahim  ,M, Customer Support,SUPPORT AGENT,"January 31, 2020",22000 EGP,3,20,Hybrid ,Active,Dalia Nabil
+EMP1677,Dina Abdelrahman,FEMALE,Operation,Operations Manager,2017-11-11,43900,4,0.13,Remote,Active,Noha Samir
+EMP1066,Daniel Ali,Male,Finance,Financial Analyst,2021-13-45,48600,11,0.03,Onsite,active,Linda Carter
+EMP1190,Hana Adel,F, Human Resources,Talent Acquisition Lead,"May 5, 2021",NA,2,5%,Onsite ,Active ,Tamer Awad
+EMP1698,mary elsayed,Female,Data & Analytics,Sr Data Analyst,2020-12-23,38300,5.0,20,Remote,Active,hossam fathy
+EMP1081,"Laila
+Kamel",F,MARKETING,Marketing Specialist,11/01/2013,"25,900",2,0.08,Onsite,1,Ghada Ashraf
+EMP1682,Mona Mansour,Female,customer support,Support Team Lead,02-28-2012,-,4,20%,Remote,Resigned,LINDA CARTER
+EMP1089,Sara Said,F,Finance,Payroll Specialist,2024-07-01,33700,4,0.0,N/A,Yes,Rasha Helmy
+EMP1316,YOUSSEF TAYLOR,male, Customer Support,Helpdesk Technician ,10-09-2014,TBD,7,5%,On-site,Active,Tamer Awad
+EMP1764,Jana Taylor,F,Finance,Financial Analyst,23/10/2017,26800,2,1,Onsite,null,Ghada Ashraf
+EMP1548,"Fahmy, Heba",Female,Info Tech,IT Support Specialist,07/11/2015,"$1,923",3,0.12,Onsite,Active,Hossam Fathy
+EMP-1198,AHMED TAYLOR,Male,IT,Systems Administrator,10/07/2013,53700,,0.07,Onsite,Active,Tamer Awad
+EMP1133,James Taylor,Male,NA,Software Engineer,09-28-2023,"EGP 72,300",10,None,Onsite,Resigned,hossam fathy
+EMP1535,DANIEL HEGAZY,male,customer support,Support Team Lead,08/04/2025,"EGP 18,600",3,0.0,Hybrid,Active,GHADA ASHRAF
+EMP1310,Ibrahim Smith,M,IT,it support specialist,"April 20, 2013","24,200",3,5,Hybrid,Active,Rasha Helmy
+ EMP1751 ,Rania Hassan,FEMALE,I.T.,DevOps Engineer,13/01/2012,31900.00,4,20,Hybrid,Active,Walid Maher
+EMP1860,Omar Elsayed,M,IT,IT Support Specialist,05/02/2019,1290000,5,8%,Onsite,Resigned ,Dalia Nabil
+EMP1586,Karim Johnson,M,Operation,Operations Coordinator,27/08/2019,"25,600",3,0.12,Onsite ,Current,Tamer Awad
+EMP1849,Ahmed  Said,M,MARKETING,Marketing  Specialist,11/03/2023,20900,3,10,Remote,Active,NULL
+EMP1113,Nour Khalil,F ,Data & Analytics,Data Engineer,2023-10-02,33400,4,0.16,Remote,Active,Sameh Rizk
+EMP1638,mona soliman,Female,Analytics,Data Engineer,2023-07-07,52400,4,27%,Remote,Active, Peter Wilson 
+EMP1761,Jana Adel,Female,Info Tech,DEVOPS ENGINEER,05/08/2014,45100.00,3,0.08,REMOTE,ACTIVE,Tamer Awad
+EMP1410,Aya Nasser,FEMALE,Sales,Account Manager ,24/01/2015,26800.00,excellent,0.27,ONSITE,Active,Rasha Helmy
+EMP1875,Omar Soliman,Male,Operation,Logistics Supervisor,2020-10-06,"EGP 19,900",2.6,20,Remote,Active,Tamer Awad
+EMP1092,David Adel,M,Operations,Procurement Officer,2025-03-04,33600,2,10,HYBRID,Active,Rasha Helmy
+EMP-1685,John Taylor,Male,Data Analytics,BI Developer,09-24-2014,56100,3,0.12,HYBRID,Active,Marwa Lotfy
+EMP1894,James Soliman,M,Customer Support,Customer Success Manager ,2019/03/22,23200,3,0.02,Onsite,Active,MARWA LOTFY
+EMP1775,Khaled Zaki,M,Data & Analytics,BI Developer,"December 25, 2021",44400,2.0,1,Remote,Active,Tamer Awad
+EMP1057,nadine adel,FEMALE,Human  Resources,HR Specialist,"August 7, 2018",NULL,-,0.13,Hybrid,Active,Rasha Helmy
+EMP1266,  Hana Mahmoud  ,F,Operations,Operations Coordinator ,2012-12-15,"EGP 41,200",2,0.1,Hybrid,Active,Hossam Fathy
+EMP1671,Sophia Ali,F,H.R.,HR Manager,2021-13-45,32100,3,0.2,hybrid,Active,adel khairy
+EMP1170,Tarek Ibrahim,M,Sales,n/a,2019-05-29,"€1,127",2,0.03,Remote,Terminated ,Sameh Rizk
+EMP1367,Emma Johnson,F,Customer Support,HELPDESK TECHNICIAN,07-20-2025,11000,-,0.33,Remote ,Active,PETER WILSON
+EMP1284,Mohamed Brown,Male,CUSTOMER SUPPORT,,03-22-2013,17300,3,0.1,hybrid,Active,Rasha Helmy
+EMP1931,hana kamel,F,operations,Operations Manager,02-09-2025,30400,6,0.0,Remote,Resigned,Sameh Rizk
+EMP1921,Mohamed Mansour,M,Sales, Sales Manager,2025-04-30,21800 EGP,3,0.2,Hybrid ,Active,Hossam Fathy
+EMP1156,Dina  Farouk,FEMALE,null,Helpdesk Technician,09/03/2023,€775,3,0.02,ONSITE,Active, Ghada Ashraf 
+EMP1737,Mohamed Khalil,M,Customer Support,Customer Success Manager ,2021-13-45,"16,400",4,N/A,Hybrid,Resigned ,Adel  Khairy
+EMP1030,"Mona
+Johnson",F,Finance,Financial Analyst ,N/A,33400.00,3,15%,Hybrid ,1,Ghada Ashraf
+EMP1797,david johnson,M, Human Resources,HR Specialist,2021-08-30,"26,500",2/5,0.03,onsite,Active,Rasha Helmy
+EMP1785,Sara Smith,F,Sales, Sales Manager,06-25-2019,39200,3.4,0.05,Onsite,1,Adel Khairy
+EMP1922,James Morsi,Male,Human Resorces,hr manager,31/07/2023,$680,4.0,0.27,REMOTE,Active,Tamer Awad
+EMP1621,James Hassan,M,Information Technology,DevOps Engineer,09-21-2013,"37,800",4.3,2%,Onsite ,Active,Tamer Awad
+EMP1935,SALMA NASSER,F,IT,DEVOPS ENGINEER,"November 8, 2023",1176000,2,0.0,Hybrid,Terminated,Dalia Nabil
+EMP-1862,Jana Farouk,F,data & analytics,SENIOR DATA ANALYST,10-22-2019,39300,2,0.0,Onsite,Resigned,hossam fathy
+EMP1187,  Salma Salem  ,Female,finance ,Accountant,02-21-2015,37300,3,0.12,Hybrid,Active, Tamer Awad 
+EMP1582,Dina Fahmy,N/A,customer support, Helpdesk Technician,28/04/2023,"EGP 16,200",3,0.0 %,REMOTE,Term.,Dalia Nabil
+EMP1407,Mostafa Hassan,male,Human  Resources,HR Manager,18/09/2019,23100,10,0.2,Onsite,Active ,Adel Khairy
+emp1654,Laila Hassan,Unknown,Human Resources,Recruiter,31/05/2017,34400,,15%,Hybrid,Active,Hossam Fathy
+EMP1232,Robert  Said,male,finance ,Financial Analyst,01.05.2013,39200,3,5,Onsite ,Terminated,Walid Maher
+EMP1478,John Nasser,Male,FINANCE,Finance Manager,2018-03-16,38100,Outstanding,1.5,Onsite,Active ,Walid
+EMP1559,Hassan  Farouk,M,Data Analytics,bi developer,2027-08-09,48600,4,13,Hybrid,Active,Peter Wilson
+emp1790,Yasmin Taylor,Female,finance ,Finance Manager,12-13-2013,1120000,4.3,0.12,REMOTE,Active,Dalia Nabil
+EMP1829,Sara Ibrahim,F,Info Tech,Systems  Administrator,2021-08-12,46700,3,15%,Remote ,Resigned,Tamer Awad
+EMP-1864,Mahmoud Adel,Male,Data & Analytics,BI Developer,12-20-2015,Confidential,2,0.1,ONSITE,Y,Tamer
+EMP1101,Daniel Adel,M,Finance,Payroll Specialist,"August 8, 2019",48700,3.0,0.02,ONSITE,Active,Tamer Awad
+EMP1409,"Khalil, Sophia",F,Marketing,marketing specialist,06-20-2021,321000,Needs Improvement,NA,Onsite,Active,peter wilson
+EMP1892,Youssef Ibrahim,M,Marketting,Marketing  Specialist,30-Nov-17,0,4,20,onsite,Active,SAMEH RIZK
+EMP1373,Ahmed Nasser,Male, Data & Analytics,Senior Data Analyst,31/07/2025,"$1,146",3.0,0.0,Hybrid,Active,Dalia Nabil
+EMP1538,MICHAEL FAHMY,M,Finanse,Accountant,10/05/2012,36600,3,n/a,Hybrid,Active,Hossam Fathy
+EMP1815,jana brown,F,data & analytics, BI Developer,2016-08-22,38300,2,null, ,Active,PETER WILSON
+EMP1760,"Soliman, Aya",Female,Sales,Business Development Rep ,04/08/2018,34000,4,0.0,Remote,Active,Dalia Nabil
+EMP1635,Ibrahim Zaki,M,I.T.,Systems Administrator,09/10/2021,60700,4,11%,Remote,Active,Rasha Helmy
+EMP1609,Omar Adel,M,Finance,Finance Manager,2015-10-14,-23700,4,0.13,Remote,ACTIVE,Noha Samir
+EMP1188,,F,IT,Systems Administrator,2021-04-10,39400,2,0.03,Hybrid,Active,Peter Wilson
+EMP1322,John Johnson,M,Customer Support, Customer Success Manager,2014-01-31,17400,3,0.02,Onsite,Active,RASHA HELMY
+EMP1357,Amr  Adel,M,Sales, Sales Manager,1970-01-01,n/a,2,13,Onsite,Active,Tamer Awad
+EMP1888,  Khaled Fahmy  ,male, IT,DevOps Engineer,2012-10-30,64300,5,0,N/A,Active,Dalia Nabil
+EMP1605,Nour Farouk,FEMALE,Marketing,Marketing Specialist,NULL,"27,700",3.9,0.16,onsite,Active,HOSSAM FATHY
+EMP01348,Nour Brown,FEMALE,marketing,Digital Marketing Manager,2012/07/21,2065000,4.0,0.16,Hybrid ,Left,Rasha Helmy
+EMP1807,Sherif Taylor,Male,Human Resources,Recruiter,2014-06-20,$760,4.1,12,In Office,Active,NA
+EMP1390,Ali Nasser,M,Fin.,Financial Analyst,07/08/2017,"EGP 49,100",3,0.02,Remote,Resigned,Tamer Awad
+EMP1159,REEM ADEL,F,Marketting,Marketing Specialist,20/11/2014,45400,3,12,Hybrid,Resigned,Sameh Rizk
+EMP1212,Karim Fahmy,M,Human Resorces,Talent Acquisition Lead,06-14-2019,1735000,3,0.12,Onsite,Active,Tamer Awad
+EMP1209,Daniel Adel,M,Analytics,Data Analyst,03/08/2012,34000,3,12,ONSITE,Active,Adel Khairy
+EMP1858,ALI FAROUK,M,Human Resources,HR SPECIALIST,2027-04-05,"24,000",4,1.5,Remote,Active,Adel Khairy
+EMP1585,David Mansour,M ,n/a,Helpdesk Technician,11-01-2025, ,4,13%,Onsite,Active,Linda Carter
+EMP1706,  Salma Brown  ,Female,Finance,Finance Manager,07-13-2021,51900,N/A,0.12,-,Active,Sameh Rizk
+EMP1823,KHALED ZAKI,M,Data & Analytics,Data Analyst,2027-05-26,36400,4,0,HYBRID,Active ,Adel Khairy
+EMP1667,  Youssef Morsi  ,M,it,software engineer,02/03/2018,"€1,745",3,20.0 %,Remote,Resigned ,Linda Carter
+ EMP1836 ,Karim Ali,Male,IT,DevOps Engineer,03/08/2012,53200,3,0.0,Hybrid,Active,Linda Carter
+EMP1259,Sherif Taylor,Male,Operations,procurement officer,26-Nov-13,29600,3,15%,Remote,Active,Hossam Fathy
+EMP1116,  Mary Said  ,Unknown,Customer Support,Support Agent,NULL,18300,3,0.10,Hybrid ,active,peter wilson
+EMP1212,Karim Fahmy,M,Human Resorces,Talent Acquisition Lead,06-14-2019,1735000,3,0.12,Onsite,Active,Tamer Awad
+EMP1619,Aya Ali,Female, Customer Support, Support Agent,11-25-2021,17200,4,0.27,Onsite,Active , 
+EMP1463,Mary Mahmoud,F,Human Resources,HR Spec.,"May 8, 2021",42900,2/5,7%,hybrid,Active,Marwa Lotfy
+EMP1277,Rania Elsayed,F,Marketting,Content Strategist,26/12/2015,34800,3.5,25.0 %,Hybrid,1,Linda Carter
+EMP1135,Mohamed Johnson,Male,Operations,Logistics Supervisor ,2022-06-03,44100,3,5,Remote,Active,Rasha Helmy
+EMP1311,Karim Abdelrahman,Male,Data & Analytics,Data Engineer,"January 17, 2021","$1,546",,0.0,Remote,Active,Marwa Lotfy
+EMP1850,Emma Mahmoud,Female,sales,Account Manager,"May 2, 2022","26,100",3,0.1,null,Active,Sameh Rizk
+EMP1097,AHMED JOHNSON,Unknown,Finance,Finance Manager,"May 9, 2012",€869,2,0.1,Hybrid,ACTIVE,Dalia Nabil
+EMP1396,Sophia Nasser,Female,IT,Systems Administrator,08-10-2022,58600,2,13,Remote,Terminated,tamer awad
+EMP1066,Daniel Ali,Male,Finance,Financial Analyst,2021-13-45,48600,11,0.03,Onsite,active,Linda Carter
+EMP1833,HANA ZAKI,FEMALE, Finance,Payroll Specialist,05-22-2021,"EGP 38,600",3,0.2,In Office,Active,Ghada Ashraf
+EMP1526,Reem Adel,F,Data Analytics,Senior Data Analyst ,2015-11-30,"53,100",1.0,2,Hybrid,Active,DALIA NABIL
+EMP1234,John Khalil,M,Data and Analytics,Data Engineer,TBD,51800,Good,15,Work from Home,NULL,Tamer
+EMP1498,amira ibrahim,F,Operations,Operations Coordinator,07-07-2022,27000,5,0.2,NA,Active,WALID MAHER
+EMP1086,Robert Johnson,M,Finanse,Financial Analyst,2017-08-15,42700,4,0.07,hybrid,Active,tamer awad
+EMP1174,Yasmin Kamel,F, IT,SOFTWARE ENGINEER,2019-07-24,"$1,926",3,0.08,Remote ,Active,TAMER AWAD
+EMP1596,mostafa adel,male,Customer Support,NA,2021/06/19,21100,1,2%,Onsite,active,Walid Maher
+EMP1233,Olivia Mansour,?,Sales,Account Manager,25/03/2021,45500,5,0.08,Hybrid,Resigned,Ghada Ashraf
+EMP1747,Mona Zaki,Female,Data & Analytics,Data Engineer,14/07/2017,n/a,1,0.04, remote,Active, Hossam Fathy 
+EMP1709,Reem Hegazy,Female,Sales,sales manager,2017/02/08,21900,2,0,Hybrid,Active,Ghada Ashraf
+EMP1567,karim hassan,Male,Customer Support,customer success manager,2018/12/27,21800,2,13.0 %,Hybrid,Active,Noha  Samir
+EMP1283,L@ila Ibrahim,F,Sales,Sales Manager,10-Aug-16,"49,600",4.2,10%,Hybrid,Active,Ghada Ashraf
+EMP-1422,John Elsayed,M ,Sales,Business Development Rep,04-Apr-16,31900,3,0.05, remote,Active,Adel
+EMP1125,Khaled Ibrahim,male,Data & Analytics,BI Developer,29-Apr-17,76100,4,27%,remote,Active ,Walid Maher
+EMP1231,Y@smin Johnson,F,Sale,Business Development Rep,19/08/2014,39100 EGP,3.0,0.12,Hybrid ,Active,adel khairy
+EMP1416,michael ibrahim,Male,finance ,Accountant ,2017-04-17,-41200,3,0.05,Onsite,Active ,Adel  Khairy
+EMP1249,Amr Smith,Male,Data & Analytics, Data Analyst,2018/12/15,57000.00,N/A,11%,Remote,Active,Adel Khairy
+EMP1486,"Salma
+Abdelrahman",F,Finance,FINANCIAL ANALYST,26/10/2022,-34100,3,0.15,Onsite,Active,noha samir
+EMP1509,Ahmed Abdelrahman,Male,sales,Sales Executive,2025-04-29,35400,4,3%,N/A,Terminated,Dalia Nabil
+EMP1905,john adel,Other,Information Technology,SOFTWARE ENGINEER,08-23-2022,43300,1,3,Remote,ACTIVE, Hossam Fathy 
+EMP1631,Mahmoud Brown,Male,Human Resources,HR Specialist,02/05/2021,NULL,3,20%,Hybrid,Active, Walid Maher 
+EMP1273,Ibrahim Salem,M,Marketing,Content Strategist,31/12/2022,18700,2.0,0.05,Remote,Current,Hossam Fathy
+EMP1822,Mostafa Hassan,M,marketing,Content Strategist,26/12/2015,37500,4,150,Remote ,Active,Adel Khairy
+EMP1601,John Salem,M,Data & Analytics,data engineer,11-Jul-17,75200,4,0.07,Onsite,active,Noha Samir
+emp1431,Jana Hegazy,Unknown,IT,Software Engineer,TBD,NULL,2,0.07,onsite,Resigned,Ghada Ashraf
+EMP1908,Nadine Mansour,,Operations,Procurement Officer ,21/04/2012,36200,NULL,0.12,Hybrid,active,Linda Carter
+EMP1565,Nour Salem,Female,operations,Logistics Supervisor ,15/04/2012,"EGP 20,900",3,20,Onsite,Active,sameh rizk
+EMP1635,IBRAHIM ZAKI,M,I.T.,Systems Administrator,09/10/2021,60700,4,11%,Remote,Active,Rasha Helmy
+EMP1791,Omar Farouk,M,H.R.,HR Specialist,n/a,"27,700",3,0%,Onsite,Active,MARWA LOTFY
+EMP1080,Robert Mahmoud,M,Finance,Finance Manager,02-06-2017,45200.00,0,0.02,Hybrid,Active,Dalia Nabil
+EMP1090,"Gamal, Yasmin",F,Data & Analytics,BI Developer,06/06/2014,NA,3,0.12,hybrid,Active,dalia nabil
+EMP1389,Mary Johnson,F ,FINANCE,Finance Manager,02-06-2016,56000,4,11,In Office,Active,Ghada Ashraf
+EMP1667,  Youssef Morsi  ,M,it,software engineer,02/03/2018,"€1,745",3,20.0 %,Remote,Resigned ,Linda Carter
+EMP1320,Hana Mahmoud,F,NULL,sales executive,"September 27, 2017","35,000",3,10,Onsite,Active,Dalia Nabil
+emp1124,omar fahmy,male,Sale,SALES EXECUTIVE,2019-07-21,43200,4,0.2,Remote,Active,Marwa  Lotfy
+EMP1810,Salma Zaki,Female,Marketing,Content Strategist,07/02/2025,27000,excellent,8%,Hybrid ,Yes, Dalia Nabil 
+EMP1909,Nour Mansour,F,Human Resorces,HR Manager,15-Mar-21,"$1,173",1.6,0.07,Onsite,Current,Ghada Ashraf
+EMP1143,Mary Zaki,Female,Marketing,Content Strategist,18/07/2014,,2,0.1,Hybrid,Active ,WALID MAHER
+EMP1162,"Olivia
+Fahmy",Female,Cust. Support,Support Agent ,05/04/2020,16900.00,2,10%,Hybrid,NULL,marwa lotfy
+EMP1637,Hassan Fahmy,M,Data & Analytics,Data Analyst,06-27-2019,"27,000",4,-0.1,Onsite,RESIGNED,Marwa Lotfy
+EMP1147,"Heba
+Salem",Unknown,it,Software Engineer,"June 22, 2013","$1,323",5,33%,NULL,Active,Adel Khairy
+EMP1625,David Brown,M, Marketing,Content Strategist,2014-09-14,NA,4,13,hybrid,Active,Noha Samir
+EMP1837,Ibr@him Abdelrahman,M,it,Software Engineer,04-18-2015,41300 EGP,0,0.01,Remote,Active,ADEL KHAIRY
+EMP1938,Sara Gamal,Female,Sales,account manager,2023-08-08,27000,2,5,N/A,Active, Noha Samir 
+EMP1361,Ali Elsayed,male,Sales ,SALES EXECUTIVE,2012-06-01,"EGP 42,000",4,20,On-site,Active,Hossam
+EMP-1675,Laila Hassan,Female,Human Resources,Talent  Acquisition Lead,16-Feb-18,28600,4,-5,Onsite,Resigned,Ghada Ashraf
+EMP1093,Yasmin Ibrahim,F ,Operations, Logistics Supervisor,2021-12-11,26800,3,0.12,Remote,Terminated,Noha Samir
+EMP1449,John Mahmoud,M,sales,Account Manager,2027-11-23,"41,600",Good,0.0 %,onsite,Resigned,Adel Khairy
+EMP1847,"Morsi, Hassan",M,Information Technology,systems administrator,02-Apr-23,463000, ,16%,Onsite,Quit,Noha Samir
+EMP1119,  Nour Smith  ,F,sales,Account Manager,2012-11-16,25900,3,0.2,Hybrid,Active, Sameh Rizk 
+EMP1355,Fatma Salem,Female,IT,Software  Engineer,2012-12-08,24300,3,0.02,Onsite,Active,Marwa Lotfy
+EMP1120,Emma  Fahmy,Female,Data & Analytics,data engineer,03-Aug-19,56100,2,0.08,Remote ,active,peter wilson
+EMP01546,  Mostafa Taylor  ,M ,I.T.,DevOps Engineer,"October 11, 2019",43000,4/5,0.0 %,Onsite,Active,Hossam Fathy
+emp1769,  Tarek Kamel  ,Male,HR,hr manager,2022-12-07,31500,3,5,Remote,Active,NOHA SAMIR
+EMP1757,Sophia Abdelrahman,Female,hr,Recruiter,29/05/2019,NA,1,0.05,Hybrid,RESIGNED,Sameh Rizk
+EMP1454,MARY BROWN,Female,Human Resources,HR Specialist,2022/02/16,25900,4,11%,Hybrid ,Active,marwa lotfy
+EMP1532,Olivia Soliman,Female,hr,Talent Acquisition Lead,02/04/2015,€663,4.0,0.07,Onsite,Active,rasha helmy
+EMP1317,"Mostafa
+Taylor",M,Sales ,sales manager,08-01-2025,36700,3,0.02,Hybrid,ACTIVE,Dalia Nabil
+EMP1329,nour soliman,F,hr,HR Specialist,17-Jan-21,25100,3,0.00,Remote,Resigned,LINDA CARTER
+EMP1523,John Nasser,M,Human Resources,HR Mgr, ,18300,3,15%,remote,Active,PETER WILSON
+EMP1531,Salma Ali,Female,Ops,n/a,14/03/2014,23100,3,8,Onsite,Resigned ,Dalia Nabil
+EMP1192,Ibrahim Nasser,Male,Operations,Operations Manager,05-May-12,"22,600",2/5,1,Hybrid,Terminated , Rasha Helmy 
+EMP1301,AMIRA FAHMY,F, Marketing,SEO Analyst,11-Jun-20,38700,3,8%,Onsite ,Active,Peter Wilson
+EMP1561,Laila Soliman,Female,Finance,Accountant,04/09/2014,"45,900",3,0.02,HYBRID,Active,LINDA CARTER
+EMP1176,Ali Brown,Male,Finance, Payroll Specialist,2017-12-27,"$1,886",3,0.0,Onsite,Active, Marwa Lotfy 
+EMP1816,Reem Kamel,F,Marketing, Digital Marketing Manager,12-09-2016,"25,400",3,0.02,Remote ,1,Peter Wilson
+EMP1189,  Mona Johnson  ,Unknown,Data Analytics,BI Developer,2021-05-03,45700,3,0.05,HYBRID,Active,Ghada  Ashraf
+EMP1069,Mahmoud Soliman,Male,n/a,Customer Success Manager,"January 26, 2016",31000,3.0,0.2,REMOTE,,Adel Khairy
+EMP1365,"Soliman, Sophia",F,Customer Support,support agent,22/11/2012,29400.00,3,10%,Hybrid,1,Peter Wilson
+EMP1191,Khaled Johnson,Male,SALES,Account Manager,26.02.2013,"26,400",4,0%,Remote,Active,Linda Carter
+emp1831,KARIM SMITH,Male,IT,NULL,07/01/2022,54400,4,0.27,Remote ,Active,Adel Khairy
+EMP1838,Mahmoud Soliman,M,IT,IT Support Specialist,18/07/2022,42800,3,0.00,onsite,Active,Hossam Fathy
+EMP1315,Youssef Johnson,?,Human  Resources,Talent Acquisition Lead,TBD,32600,4,-5,Hybrid,Active,HOSSAM FATHY
+EMP1570,Ibrahim Ali,M,Marketing,Marketing Specialist ,06-26-2013,"25,500",1,1%,On-site,Resigned ,Ghada Ashraf
+EMP1076,Rania Gamal,Female,n/a,Support Team Lead,"January 6, 2022","19,500",3,0.15,Onsite,Resigned,Ghada Ashraf
+EMP1464,Khaled Elsayed,M,operations,Operations Coordinator,02-01-2014,34300.00,Outstanding,15,Remote,Active,Peter Wilson
+EMP1930,Rania Brown,Unknown, Sales,Business Development Rep ,"June 11, 2020",48500.00,3.5,7,hybrid,Active,peter wilson
+EMP1401,Mary Zaki,Female,Marketting,Digital Marketing Manager,30.07.2025,325000,3,20%,Onsite,Active,Peter Wilson
+EMP1753,Hassan Ibrahim,male,IT,Systems Administrator,25/10/2017,73700,4,0.27,Hybrid,Resigned,Dalia Nabil
+EMP1510,David Morsi,Male,IT,Software Engineer,2016-02-18,38000,3,0.02,Hybrid,Active,Walid Maher
+EMP1505,Yasmin Said,,data & analytics,Data Analyst,23/06/2018,71200,3,0.12,Hybrid,Active,N/A
+EMP1211,"Taylor, Yasmin",Female,Marketing,SEO Analyst ,22.09.2013,NA,5,33%,Hybrid,Active,RASHA HELMY
+EMP1299,Mostafa Hassan,Male,Data & Analytics,data analyst,2027-07-16,NULL,4,0.11,Remote ,Y,Tamer Awad
+EMP1376,  Yasmin Nasser  ,F,n/a,HR Specialist,"December 17, 2024",27100,3,0.15,Hybrid,Active,Noha Samir
+EMP1923,Mostafa Zaki,M ,MARKETING,Marketing Specialist,2022-11-16,32000,3,0.02,Remote,Active,Dalia Nabil
+EMP1369,Ibrahim Morsi,Male,Customer Support,Helpdesk Technician,2016-09-22,20200,4,0.2,Remote,Active,Sameh Rizk
+EMP1144,Dina Abdelrahman,F,n/a,SEO Analyst,06-27-2016,"EGP 21,700",4.0,0.27,Remote,Resigned,Rasha Helmy
+EMP1752,Laila Farouk,Unknown,operations,Logistics Supervisor ,01-05-2015,"22,300",GOOD,0.01,Onsite,Active ,GHADA ASHRAF
+EMP1572,Sherif Gamal,Male,sales,Sales Executive,12-19-2024,38700,3,8,Onsite,Active,peter wilson
+EMP1250,,Male, Human Resources,RECRUITER,2015/12/09,See contract,4,0.0,Remote,ACTIVE,noha samir
+EMP1755,Mohamed Mansour,Unknown,Human Resources,HR Specialist,04/03/2014,See contract,4,0.2,Hybrid,Active, Walid Maher 
+EMP1733,Hassan Taylor,Male,Marketing,SEO Analyst,2014-04-14,"€1,039",4,0.07,Onsite,Terminated,
+EMP1688,Yasmin Khalil,F,Sales,business development rep,06/05/2017,48200,4.0, ,Hybrid ,Resigned,DALIA NABIL
+EMP1475,Michael Ibrahim,Male,FINANCE,Accountant,2021-12-14,37400,4/5,7%,Remote,Active,Rasha Helmy
+EMP1330,Reem Salem,Female,Finance,payroll specialist,2019-08-24,33600,2,5%,Onsite,Active,linda carter
+EMP1262,Rania Adel,F,Marketing,Marketing Specialist,10-Jan-14,22600,4,0,Remote,resigned,NOHA SAMIR
+EMP1534,Aya Farouk,Female,operations,LOGISTICS SUPERVISOR,2018-08-14,"30,100",4,NULL,Hybrid ,Terminated,Ghada Ashraf
+EMP1804,"Tarek
+Mansour",M,Sales,Sales Manager,19/07/2017,"35,700",3,0.2,Hybrid,Resigned,dalia nabil
+EMP1547,Sherif Zaki,M,Operations,Procurement Officer,23/12/2024,$830,Outstanding,null,Onsite ,Active,Marwa Lotfy
+EMP1241,Daniel Kamel,Male,I.T.,DevOps Engineer,08-03-2013,372000,2,0.01,remote,Active,Walid Maher
+EMP1157,James Johnson,M,human resources,HR Specialist,04-23-2018,"EGP 26,600",5,0.33,Onsite,Active,Dalia Nabil
+EMP1374,Ibrahim Morsi,M,IT,software engineer,2021-09-04,46500,3,0.0,Hybrid,Active,Ghada Ashraf
+EMP1160,  Robert Hegazy  ,M,Data and Analytics,Data Analyst ,06/01/2013,"30,600",,0.27,WFH,Active,Linda Carter
+EMP1197,Heba Farouk,?,Operations,Logistics Supervisor,2015/02/20,33000.00,3,0%,Hybrid,Active,DALIA NABIL
+EMP01219,  Michael Hassan  ,M,customer support, Support Agent,"August 17, 2018",n/a,5,0.03,Hybrid,Active,Walid Maher
+ EMP1514 ,AHMED IBRAHIM,M,Data & Analytics,BI Developer ,26-May-15,"57,000",5,0.0,Hybrid,Active,n/a
+EMP1571,Mahmoud Morsi,Male,Operation,Operations Coordinator,-,21100,4,0.13,hybrid,Active,Sameh Rizk
+EMP1404,Rania Khalil,Unknown,Finance,FINANCE MANAGER,"December 9, 2021",0,2,3%,Remote,Active,NOHA SAMIR
+EMP1230,JANA IBRAHIM,F,CUSTOMER SUPPORT,Support Team Lead,"July 14, 2021",1,4,11%,Onsite,Resigned,Hossam Fathy
+EMP1578,Michael Nasser,,Operations,Logistics Supervisor,2025-05-05,36800,-,8%,onsite,Active,Walid Maher
+EMP-1111,Sara Brown,Female,Human Resources,talent acquisition lead,02/06/2012,"EGP 25,900",2,0.08,Hybrid,Active,Adel  Khairy
+EMP1258,Rania Ali,Unknown,Finance,FINANCIAL ANALYST,2021/06/01,37000,2,0.03,Hybrid,ACTIVE,Hossam Fathy
+EMP1163,Robert Soliman,male,Marketing,content strategist,2027-04-11,31100,NULL,0.10,Remote,Resigned,GHADA ASHRAF
+EMP1455,  Amr Brown  ,Male,HR,HR MANAGER,2018-07-13,25600,5,None,Onsite,Active,null
+EMP1507,"Olivia
+Brown",,CUSTOMER SUPPORT,Support Team Lead,2025-03-15,€703,3,5,Onsite,ACTIVE,tamer awad
+EMP1176,Ali Brown,Male,Finance, Payroll Specialist,2017-12-27,"$1,886",3,0.0,Onsite,Active, Marwa Lotfy 
+EMP1809,MARY FAHMY,FEMALE,N/A,Sales Executive,04-21-2012,724000,4,0.07,Onsite,Active,NOHA SAMIR
+EMP1045,  James Brown  ,male,-,Support Agent,2019-11-21,16600,3,15%,Hybrid,Active,Peter Wilson
+EMP1042,Jana Adel,Female,IT,devops engineer,2022-02-03,38200,3,0.1,HYBRID,Active,Ghada Ashraf
+EMP1161,John  Abdelrahman,Unknown,Operations,Logistics Supervisor,24/10/2020,45200,4,0.13,Hybrid,Active,Peter Wilson
+EMP1427,Nour Zaki,F,Operations,Procurement  Officer,30/07/2021,-,N/A,0.03,hybrid,Yes,Noha Samir
+EMP1545,Omar Brown,M,IT,IT  Support Specialist,"September 22, 2013",32500,3.0,5,Onsite ,N/A,GHADA ASHRAF
+EMP1606,Khaled Zaki,M,Information Technology,Software Engineer ,N/A,1810000,3,null,Remote,1,Peter Wilson
+EMP1303,Yasmin Zaki,N/A,OPERATIONS,Operations Manager,09/11/2017,"31,300",5,0.17,Remote,Active,Ghada Ashraf
+EMP1732,Ahmed Brown,Male,Operations,Operations Coordinator,23/09/2020,,4.5,0.1,Hybrid,Active,HOSSAM FATHY
+ EMP1939 ,"Fahmy, Tarek",M,Marketing,SEO Analyst,"January 10, 2020",20000,4,0.13,Remote,Active,Ghada Ashraf
+emp1307,Tarek  Johnson,Male,Fin., Finance Manager,"June 6, 2021","$1,563",3,10%,Hybrid,Active,Dalia
+emp1124,omar fahmy,male,Sale,SALES EXECUTIVE,2019-07-21,43200,4,0.2,Remote,Active,Marwa  Lotfy
+EMP1353,michael hegazy,M,Sales ,Sales Manager,10-04-2018,34000.00,Average,20%,ONSITE,Active ,Tamer Awad
+EMP1695,Rania Johnson,F,Human Resources,null,04-14-2013,22300,4,0.0,Onsite,Active,GHADA ASHRAF
+EMP1553,Olivia Morsi,F,it,DevOps Engineer,06.08.2019,"52,900",4,0.0,WFH,Active,dalia nabil
+EMP1590,Dine Soliman,F,SALES,Account Manager,2021-13-45,n/a,3,0.15,On-site,active,Dalia Nabil
+EMP1216,Salma Mansour,Female,IT,DevOps Engineer,2021-13-45,"EGP 30,600",5.0,33%,Hybrid,Active,Peter Wilson
+EMP1423,Nour Ali,Female,sales,Sales Executive,29/11/2014,24300,99,1%,Onsite,Active,Hossam Fathy
+EMP1906,Nadine Gamal,F,HR, Talent Acquisition Lead,20/07/2017,26200,1,0.0,Hybrid,Active,walid maher
+EMP1341,Sherif Kamel,M,Marketing,Marketing Specialist,22-Jul-20,27100,5,0.20,Hybrid,1,Marwa Lotfy
+EMP1640,Heba Kamel,N/A,Data & Analytics,Data Analyst,2015-08-14,null,2,0.08,ONSITE,Active, 
+EMP1738,Fatma  Khalil,F,Operation,Operations Manager,2017-06-07,22400,2,0.05,Hybrid ,Active,null
+EMP1158,  Hana Mansour  ,F,Ops,PROCUREMENT OFFICER,,18000,2,5%,onsite,Active,DALIA NABIL
+EMP-1418,Mohamed Johnson,Male,IT,Software Engineer,27-Oct-14,45300,Average,0.12,Onsite ,Active,Hossam
+EMP1126,Dina Johnson,F,Customer Support,Helpdesk  Technician,04-27-2018,23300,3.9,0.15,Hybrid ,Resigned,Linda Carter
+EMP1140,Mona Elsayed,F,operations,procurement officer,2018/02/27,"EGP 30,900",4,0%,,Active,ADEL KHAIRY
+EMP1031,"Mahmoud
+Taylor",male,Human Resources,HR Manager,06-14-2019,32900,1.9,0.08,Onsite,Active,Marwa Lotfy
+EMP1036,Amira Smith,F,sales,Sales Manager,2023-05-17,"27,200",NULL,15%,Hybrid ,Active,Sameh Rizk
+EMP1041,Sherif Adel,M,hr,hr manager,"September 21, 2014",25900,4,0.16,onsite,Active ,marwa lotfy
+EMP1646,Amr Ibrahim,Male,Sales, Account Manager,2014-08-25,43000,5.0,8%,Hybrid ,active,rasha helmy
+EMP1574,Dina Hegazy,F,FINANCE,Payroll Specialist,13-Jul-14,45800 EGP,6,0.20,Remote,Active,Rasha Helmy
+EMP1835,Mohamed Johnson,male,Operation,Logistics Supervisor,08-11-2018,null,4,20,Remote,active,Ghada  Ashraf
+EMP1015,Omar Smith,M,H.R.,HR Manager,13/03/2025,€666,2,0.0,Remote,Active,Hossam Fathy
+EMP1617,Yasmin Elsayed,F,operations,Procurement Officer,05-06-2018,39100 EGP,3,0.1,HYBRID,Active,Sameh Rizk
+EMP1513,Robert Zaki,male,Sale,Business Development Rep ,,NA,2,500,Onsite,Active , Rasha Helmy 
+EMP1019,Omar Adel,male,Sales,Sales Executive,15.02.2024,41400,5,0.13,Remote,Active ,Rasha Helmy
+EMP1491,Jana Ibrahim,Female,Human Resorces,Recruiter,06-17-2014,35300,4,0.11,Onsite,ACTIVE,Adel Khairy
+EMP1442,Ahmed Brown,M,Human Resources,Recruiter ,2021-13-45,"EGP 18,200",6,10%,REMOTE,Active ,hossam fathy
+EMP1007,Mohamed Smith,male,Data & Analytics,BI Developer,06-26-2013,"39,300",5.0,0.2,Remote,Y,Adel Khairy
+EMP1885,Amr Mahmoud,Male,Data & Analytics,BI DEVELOPER,TBD,39400.00,3,10.0 %,Hybrid,Active,Tamer Awad
+EMP1717,Rania Nasser,F,Finance,FINANCE MANAGER,2023-10-05,24800.00,2,0.0,remote,Active,Adel Khairy
+EMP1506,"Amr
+Zaki",M,Operations,Procurement Officer,-,-39900,4,16,Onsite ,Active,Dalia
+EMP1780,"Fahmy, Tarek",Unknown,human resources,Recruiter,"December 24, 2023",25700,3,12%,Hybrid,Resigned,Noha  Samir
+EMP1350,DANIEL ALI,male, Finance,Payroll Spec.,2013-08-13,45200,2,13,hybrid,Active,Dalia Nabil
+EMP1324,Olivia Morsi,F,,Support  Team Lead,16-Sep-25,17500,3,0.0,Hybrid ,Resigned,Marwa Lotfy
+EMP1784,Daniel Said,M,Ops,Procurement Officer,01/07/2020,$566,4,0.03,Onsite,Active,DALIA NABIL
+EMP-1740,Karim  Mahmoud,Male,NA,Systems Administrator,2017-04-19,45900,3.0,0.2,ONSITE,Active,GHADA ASHRAF
+EMP1629,Salma Hegazy,N/A,Data and Analytics, BI Developer,01.10.2024,"31,300",2,0.0,HYBRID,Active,ADEL KHAIRY
+EMP1739,Reem Smith,F,Info Tech,DEVOPS ENGINEER,19/02/2012,30100,3,8%,Remote ,Active,Sameh Rizk
+EMP1693,James Said,M,Marketting,Digital Marketing Manager,"June 10, 2021",$963,Average,0.07,In Office,Active, Hossam Fathy 
+EMP1206,Amira Abdelrahman,F,Analytics,BI Developer,08-30-2012,"54,100",99,n/a,Onsite,Active,Peter Wilson
+EMP1185,Jana Brown,F,Finance,Financial Analyst ,05-01-2022,33200,3,2.0 %,Remote,RESIGNED,ADEL KHAIRY
+EMP1351,"Farouk, Mohamed",Male,Marketing,Marketing Specialist,23/11/2024,"37,600",5,0.25,Onsite,Active,Adel Khairy
+emp1252,Ibrahim Adel,,Operations,OPERATIONS COORDINATOR,2023-03-16,37300.00,Needs Improvement,0.03,Onsite,Active,Linda Carter
+EMP1375,Sophia Johnson,F,sales,Business Development Rep,NULL,26100,n/a,1.5,Onsite,Active,peter wilson
+EMP1630,Nour Adel,Female,Marketing,Digital Marketing Manager,n/a,31100,4,0.00,remote,Active,Rasha Helmy
+EMP1653,Amr Smith,Other,Data & Analytics,Senior Data Analyst,03/09/2023,"€2,436",3,2,Hybrid,Active,Peter Wilson
+EMP1725,,F,Data & Analytics,Senior Data Analyst ,23/11/2020,30500,3,0.05,ONSITE,ACTIVE,Rasha Helmy
+EMP1731,John Smith,M,finance , Financial Analyst,24/02/2024,0,3,8%,REMOTE,Active,NOHA SAMIR
+EMP1270,Amira Khalil,Female,Human Resources,Recruiter,2013-04-24,"33,700",3,0.12,Hybrid ,Terminated,sameh rizk
+EMP1298,Tarek Johnson,male,Customer Support,Helpdesk Technician,2015-12-25,"EGP 28,300",3,0.12,Onsite,Active,Walid
+EMP1673,J@na Gamal,Female,Sales, Account Manager,2024-06-10,35200,2.0,0.1,Onsite ,Yes,tamer awad
+EMP1933,Aya Mahmoud,Female,Human Resources, Recruiter,07-26-2014,17300,Average,27%,onsite,Active,HOSSAM FATHY
+ EMP1519 ,Nadine  Salem,F,Customer Support,Support Agent,10-30-2012,"17,000",3,0.0,Onsite,Active,Tamer Awad
+EMP1030,"Mona
+Johnson",F,Finance,Financial Analyst ,N/A,33400.00,3,15%,Hybrid ,1,Ghada Ashraf
+EMP1408,"Khalil, Amira",F,Human Resources,Recruiter,24/03/2016,25100,3/5,15,Remote,Active,Marwa Lotfy
+EMP-1382,HASSAN MORSI,Male,Marketing,Content Strategist,"October 2, 2012",0,-1,0.08,Hybrid,Active,Hossam Fathy
+EMP1715,Karim Said,M,Operations,Procurement  Officer,20-Jul-20,22400,99,0.15,Remote,Active,Noha Samir
+EMP1928,Mona Johnson,F,IT,DevOps Engineer,12/04/2022,Confidential,5,0.2,HYBRID,Resigned ,Peter Wilson
+emp1721,Emma Kamel,F,Marketing,SEO Analyst,30.09.2025,37700,4,0.2,Remote ,Active,Linda Carter
+ EMP1048 ,Ali Brown,Unknown,Operations,Logistics Supervisor,03-13-2022,494000,4,0.2,Onsite,Active,ADEL KHAIRY
+EMP1034,James Mansour,M,Human Resorces,HR Specialist,2025/05/19,NULL,99,0.16,Onsite,Active,PETER WILSON
+EMP1060,Michael Farouk,M,Marketing,Marketing Specialist,12-24-2023,21800.00,1,0.0,Hybrid,Yes,Sameh Rizk
+EMP1061,Nour Hassan,Female,marketing,SEO  Analyst,2022-09-26,28100,2,0.0,Onsite,Terminated,Rasha Helmy
+EMP1539,Heba Said,F,Data & Analytics,Senior Data Analyst,2020-04-22,"EGP 53,800",4,0%,Hybrid,active, Marwa Lotfy 
+EMP1730,Ahmed Smith,M,Finance,Accountant,12-11-2016,57000,2,0.03,Hybrid ,Active ,adel khairy
+EMP01702,Sara Ali,FEMALE,IT, Systems Administrator,2016-04-02,35900,3,0.12,Onsite,ACTIVE,Tamer Awad
+emp1325,Ibrahim Soliman,M,sales,Business Development Rep,2021-11-19,19700,3,0.12,Remote,Active, Tamer Awad 
+EMP-1241,Daniel Kamel,Male,I.T.,DevOps Engineer,08-03-2013,372000,2,0.01,remote,Active,Walid Maher
+EMP1812,mohamed said,Male,Finance,Payroll  Specialist,05-06-2024,43900,6,0.2,null,Active,MARWA LOTFY
+EMP1306,"Amr
+Farouk",Male,Marketing,MARKETING SPECIALIST,23/07/2022,21900,3,5,Hybrid,Resigned,Tamer Awad
+EMP1872,Ahmed Abdelrahman,M,Sales,Business Development Rep,2012-07-26,38000 EGP,2.0,13%,hybrid,Active,Noha Samir
+EMP1665,Salma Brown,F,Ops,Operations Coordinator ,08.12.2021,33400 EGP,11,7,HYBRID,Active,Tamer Awad
+EMP1588,"Aya
+Gamal",F ,Data & Analytics,BI Developer,06-16-2012,-56900,3,12%,ONSITE,Active,Noha Samir
+EMP1316,Youssef Taylor,male, Customer Support,Helpdesk Technician ,10-09-2014,TBD,7,5%,On-site,Active,Tamer Awad
+EMP1313,Laila Mahmoud,Female,H.R.,Recruiter,07-10-2018,25900,3,0.12,Onsite,Resigned,Sameh Rizk
+EMP1364,Ibrahim Johnson,M,Human Resources,HR Manager,"December 8, 2022",22200,3,8,Remote ,active,n/a
+EMP-1317,"Mostafa
+Taylor",M,Sales ,sales manager,08-01-2025,36700,3,0.02,Hybrid,ACTIVE,Dalia Nabil
+emp1724,Aya Adel,Female,IT,IT Support Specialist ,2016-08-25,45900,3,2%,Hybrid,Active,MARWA LOTFY
+EMP1801,Daniel Soliman,male,Cust. Support,Support Team Lead,15/04/2019,"22,800",4.1,0.2,Hybrid ,Active,marwa lotfy
+EMP1024,Salma Mansour,F,Data & Analytics,Senior Data Analyst,n/a,47400,5,0.03,Remote ,Active,Linda Carter
+EMP1154,Emma Brown,F,Information Technology,it support specialist,2023-07-20,47900,3,0.20,Remote,Active,ghada ashraf
+EMP1580,Salma Zaki,Female,IT,Software Engineer,03-26-2014,55200,4,0.27,Hybrid,Active,SAMEH RIZK
+EMP1026,,N/A,Human Resources,Recruiter,"April 28, 2014",38600,2,0.01,Remote ,Active,SAMEH RIZK
+EMP1651,Sherif Fahmy,M,Data & Analytics,Data Engineer,2024-06-01,"EGP 66,900",4,16%,Onsite,Active,walid maher
+EMP-1685,John Teylor,Male,Data Analytics,BI Developer,09-24-2014,56100,3,0.12,HYBRID,Active,Marwa Lotfy
+EMP1430,Mostafa Abdelrahman,Male,Human  Resources,HR Manager,08-Oct-18,NA,5,0.13,Onsite,Active,MARWA LOTFY
+EMP1477,"Adel, John",male,Human Resources,hr specialist,2023-09-04,€984,4,0.0,HYBRID,Active,Tamer Awad
+EMP1399,Amira Nasser,Female, IT,IT Support Spec.,2019-12-19,40100,3,0.2,Hybrid ,Active,Walid
+EMP-1488,Robert Ali,N/A,Data & Analytics,BI Developer,"February 1, 2023","EGP 54,600",2,5,Remote ,Resigned,tamer awad
+EMP1705,EMMA HEGAZY,Female,Cust. Support,Helpdesk Technician,17-Aug-22,16200,7,0,Remote,Active,Ghada Ashraf
+EMP1029,Jana Hassan,FEMALE,Sales, Sales Executive,,"32,400",4,7.0 %,onsite,Y,Walid Maher
+EMP1628,REEM ZAKI,F, ,Sales Manager,02/07/2022,29900,5,33,Onsite,active,Sameh Rizk
+EMP1643,  Nadine Fahmy  ,F,Fin.,financial analyst,06-27-2024,NA,1,0.03,Onsite,Active, Sameh Rizk 
+EMP1697,  Youssef Adel  ,Male,Human Resources,Talent Acquisition Lead,02-Dec-16,"37,700",2.3,11,Onsite,ACTIVE, 
+EMP1195,"James
+Khalil",M,Information Technology,Software Engineer,06/11/2017,47600 EGP,3,15%,Onsite,Yes,Noha Samir
+EMP1363,David Johnson,Male,HR,HR Manager,10-09-2025,€921,4,7,onsite,Active,linda carter
+EMP1142,emma brown,Unknown,Human Resources,HR Manager ,02/02/2022,39100,3.0,0.02,HYBRID,Active,Noha Samir
+EMP1343,laila morsi,F,Sale,Account Manager,"November 24, 2015",37800,GOOD,0.0,Onsite,Active,WALID MAHER
+EMP1515,Aya Brown,F,NULL,Account Manager,2012-01-28,Confidential,4,0.27,Remote,Active, Noha Samir 
+EMP1293,Robert Abdelrahman,Male,Data and Analytics,Data Analyst ,2020-11-16,"68,000",3,8,Remote ,Active ,walid maher
+EMP1246,Amira Mahmoud,Female,Human Resources,N/A,2019-02-05,20200,4,0.2,Onsite,Active ,Sameh Rizk
+ EMP1294 ,Fatma Smith,F,Marketing,Digital Marketing Manager,04-15-2018,38400,Average,3,remote,Yes,Marwa Lotfy
+EMP1280,"Aya
+Farouk",F,Data Analytics,DATA ENGINEER,2020-06-29,43900.00,1.2,0.2,Hybrid,active,Tamer Awad
+ EMP1384 ,Sherif Hassan,male,Sales,Sales Executive,2024/04/29,26700.00,4.0,0.16,onsite,Terminated ,Walid Maher
+EMP1581,Amira Morsi,F,-,Logistics Supervisor ,1970-01-01,n/a,2,0.01,Hybrid,Active,Rasha Helmy
+EMP1272,Laila Farouk,F,Finance, Finance Manager,18.01.2020,-53500,1,4%,Hybrid,ACTIVE,N/A
+EMP1508,Omar Hassan,M,Data and Analytics, Data Analyst,12-Oct-23,34800,3,8,Hybrid,Active,Ghada Ashraf
+EMP1501,Fatma Elsayed,Female,SALES,Account Manager ,2025/04/09,99999999,4,16,Remote ,Active,MARWA LOTFY
+EMP1863,Rania Hegazy,F,Sales ,business development rep,"March 24, 2022",29400 EGP,3,15%,hybrid,terminated,Noha Samir
+EMP1522,youssef ali,M,Customer Support,support team lead,31/05/2013,€724,3.0,15%,Onsite,active,Tamer Awad
+EMP1043,Heba Mahmoud,F,null,Content Strategist,02-03-2018,26100,5,0.03,Remote,Active,Adel Khairy
+EMP1321,Mohamed Fahmy,M,Operation,operations manager,07-21-2021,"EGP 33,500",2,0.0,Remote,Resigned,Tamer Awad
+EMP1689,Nour Zaki,F,CUSTOMER SUPPORT,Support Agent,12-01-2013,29100,5,0.25,onsite,Resigned,
+EMP1456,Sherif Said,M,customer support,Helpdesk Technician,2027-07-03,NULL,2,3,Onsite,Active,Rasha Helmy
+EMP1759,John Hassan,, ,Operations Coordinator,04-20-2019,31900,3,20,Onsite,ACTIVE,DALIA NABIL
+EMP1618,Nadine Said,F,Customer Support, Support Agent,27/03/2016,-14600,3,0.0,onsite,Yes,Marwa Lotfy
+EMP1398,KHALED ELSAYED,M,Operations,Operations Manager,02-05-2020,25200,3,0.1,ONSITE,Active,Dalia Nabil
+EMP1808,Mahmoud Ibrahim,M, Human Resources,HR SPECIALIST,19/03/2019,21800,3.0,0.02,Onsite ,Active,Rasha Helmy
+EMP1424,Nadine Hegazy,Female,Marketting,Marketing Specialist,20/03/2020,24000,4,0.00,Remote,Active,Dalia Nabil
+EMP1482,Amr Mahmoud,M,Customer Service, Support Team Lead,31/01/2014,24000,n/a,33%,Remote,active,Tamer Awad
+EMP1686,Mohamed Mansour,M,null,DATA ENGINEER,2027-11-28,26400,2,1%,Hybrid,Resigned,Marwa Lotfy
+EMP1597,jana farouk,F,Human Resources,Talent Acquisition Lead,"June 12, 2012",18000,4.1,None,hybrid,ACTIVE,DALIA NABIL
+EMP1473,John Brown,M ,Info Tech,DevOps  Engineer,15.03.2016,491000,4,13%,Hybrid,Resigned ,Marwa Lotfy
+EMP1366,"Zaki, David",Male,Data & Analytics,bi developer,2025-03-07,55000 EGP,4,500,Onsite ,terminated,ghada ashraf
+EMP1287,Salma  Mansour,Female,HR,HR Mgr,03.03.2014,19000,3,15.0 %,hybrid,Active,HOSSAM FATHY
+EMP1796,Khaled Abdelrahman,Male,Customer Support,Support Agent,2019-12-24,10900,3/5,0.10,Onsite ,ACTIVE,Noha Samir
+EMP1458,,M,Operations,Operations Coordinator, ,32600 EGP,4,150,-,ACTIVE,Hossam Fathy
+EMP1696,OMAR SMITH,M,Finance,Payroll Spec.,2022-06-25,40100,3,0.12,Hybrid,Active,Noha Samir
+EMP1226,Aya Abdelrahman,F,IT,DevOps Engineer,27.06.2021,35700,4,0.07,Hybrid,Active,walid maher
+ EMP1460 ,Laila Ali,Female,it,Systems Administrator,01-29-2012,50200,3,0.2,WFH,resigned,PETER WILSON
+EMP1049,Sara  Soliman,Female, Human Resources,HR Specialist,06/11/2019,22000,2/5,0.0,Remote,Terminated,ghada ashraf
+EMP1489,Karim Morsi,M , IT,DevOps  Engineer,2023-12-01,"EGP 39,200",4,0.27,REMOTE,Active ,NOHA SAMIR
+EMP1091,"Rania
+Zaki",Female,Data & Analytics,Data Analyst,2015-02-19,31100,GOOD,0.07,remote,Active , Peter Wilson 
+EMP1432,Ali Fahmy,Male,sales,business development rep,10-05-2024,45400,4,16,Onsite ,Active,Marwa Lotfy
+EMP1770,Nadine Johnson,Female,NULL,Data Engineer ,TBD,49900,3,0.08,Hybrid,RESIGNED,Adel Khairy
+EMP1889,Nour Taylor,Female,Marketing,Digital Marketing Manager,02-11-2019,35500,n/a,150,Onsite,Active,Adel Khairy
+EMP1228,Aya Morsi,Female,Cust. Support,helpdesk technician,2021/12/15,-18800,2/5,0.0,Remote,Active,walid maher
+EMP1668,  Sophia Gamal  ,F,HR,Talent Acquisition Lead,2012/07/09,1,2,0,HYBRID,Active,Walid Maher
+EMP1155,Youssef Ibrahim,Male,Mktg,SEO Analyst ,2025-10-20,27700,5,0.08,Onsite,Resigned ,Marwa Lotfy
+EMP1681,Fatma Khalil,F,Human Resources,Recruiter,10/01/2020,21400,4,13,Hybrid,ACTIVE,Rasha Helmy
+ EMP1521 ,Tarek Kamel,M,it,Software Engineer ,12/11/2015,50600,5,0.03,Onsite,Yes,Linda Carter
+EMP1108,OMAR MANSOUR,Unknown,Customer Service,Helpdesk Technician,22/11/2022,20500,3,0.08,HYBRID,Active,Adel  Khairy
+EMP1239,Michael Morsi,M,Info Tech, Software Engineer,2020-11-20,50300, ,0.11,onsite,Active,Marwa  Lotfy
+EMP1673,J@na Gamal,Female,Sales, Account Manager,2024-06-10,35200,2.0,0.1,Onsite ,Yes,tamer awad
+EMP1655,YASMIN ZAKI,Female,operations,Operations Coordinator,2013-01-26,NA,5,None,Onsite,active,Hossam  Fathy
+EMP1613,  Sara Hassan  ,F,Customer Support,Support Team Lead,"April 2, 2019",29100,3,0.08,Hybrid,Active,adel khairy
+EMP1806,"Omar
+Ibrahim",,data & analytics,Data Engineer,10/10/2023,"EGP 42,500",4,0.11,Remote ,Active,Rasha Helmy
+EMP1413,Sara Said,F,human resources,Recruiter,1970-01-01,N/A,3.0,8%,ONSITE,Resigned,Hossam Fathy
+EMP1786,David Ali,Male,Sales ,Account Manager,2023-10-22,1,3.5,0.2,Remote,Active,Marwa Lotfy
+EMP1610,James Ali,Male,Human Resources,Talent Acquisition Lead,03-05-2022,"$1,140",3,0.08,Hybrid,active,Walid Maher
+EMP1217,Jana Ibrahim,F,Operations,Operations Coordinator,06-14-2014,,4,0.16,Remote,Yes,-
+EMP1289,youssef adel,M ,Info Tech,Systems Administrator,01/10/2016,58800 EGP,2,0.1,Remote ,Terminated,Adel Khairy
+EMP1312,,F,Finanse,Accountant,03/02/2012,41000,3,12.0 %,Onsite ,active,Adel Khairy
+EMP1260,HANA KHALIL,N/A,marketing, Digital Marketing Manager,2019-01-24,2100000,3,12,Onsite,Active,Ghada Ashraf
+EMP1766,Mary Johnson,F,Info Tech,SYSTEMS ADMINISTRATOR,23.05.2014,"42,300",4.2,20,Onsite,Active ,Walid
+EMP1869,Mary Farouk,Female, Data & Analytics,N/A,2024-06-18,"EGP 76,700",2,0.1,On-site,Resigned,Linda Carter
+EMP1199,N@dine Hassan,F,HR,Talent Acquisition Lead,2012/04/07,16200,4,0.13,Remote,Active,Marwa Lotfy
+EMP1774,Salma Ibrahim,F , Sales,Account Manager ,11-23-2020,"31,100",Outstanding,0.07,Hybrid,active,NA
+EMP1464,Khaled Elsayed,M,operations,Operations Coordinator,02-01-2014,34300.00,Outstanding,15,Remote,Active,Peter Wilson
+EMP1425,Mona Johnson,FEMALE,Data & Analytics,BI DEVELOPER,2013-04-22,63600,3,0.0,hybrid,Active,Walid Maher
+EMP1723,Sara Kamel,F,Finance,PAYROLL SPECIALIST, ,61600,3,0.12,remote,Active,Peter Wilson
+EMP1397,Nadine Fahmy,F,Marketing,MARKETING SPECIALIST,2027-01-19,-21000,2,0.05,Onsite,Active,Tamer Awad
+EMP1222,David Zaki,M,null,Systems Administrator,10/09/2021,42300,4,0.11,On-site,Active,Adel Khairy
+EMP1050,Robert Said,M,Finanse,financial analyst,2022/08/15,424000,3,0.08,ONSITE,Active,NOHA SAMIR
+EMP1487,Mahmoud Morsi,Unknown,Sales,Business Development Rep,2014-07-25,33600,3, ,Onsite,ACTIVE,
+emp1252,Ibrehim Adel,,Operations,OPERATIONS COORDINATOR,2023-03-16,37300.00,Needs Improvement,0.03,Onsite,Active,Linda Carter
+EMP1765,James Johnson,M,Info Tech,IT Support Specialist,2020-07-11,"$1,613",1,0.0,Hybrid,Active,Adel Khairy
+EMP1359,,Unknown,IT, Software Engineer,01-09-2019,37800,4.8,0.15,onsite,Resigned,Sameh Rizk
+EMP1471,nadine ibrahim,F,IT,DEVOPS ENGINEER,2015-06-26,50400,5,0.20,ONSITE,Resigned,Adel Khairy
+EMP1502,Ibrahim Farouk,Male,Human Resources,Recruiter,22/11/2013,40300,3,0.05,Onsite,Active,Adel Khairy
+EMP1151,Robert Elsayed,Male,Operations,Operations Coordinator,"August 20, 2012",19300,5,0.17,Hybrid,Active,Linda Carter
+EMP1378,Dina Taylor,Female,Cust. Support, ,20/04/2020,-19800,-,10,Work from Home,Active,MARWA LOTFY
+EMP01516,Rania Brown,F,H.R.,HR Specialist,2020-03-11,27300,-,0.03,Onsite,ACTIVE, Walid Maher 
+EMP1913,Nadine Fahmy,F,Sales, Sales Manager,2012-05-07,30300,3,2.0 %,Remote,Active,Hossam Fathy
+EMP1002,HASSAN KHALIL,M,Human Resources,hr manager,2021-13-45,25200,3,0.1,remote,Active, Sameh Rizk 
+EMP1891,Salma Farouk,Female,Sales,account manager,N/A,40700,,0.0,Hybrid,Resigned,WALID MAHER
+EMP1728,MOHAMED MORSI,M, Finance,Payroll Specialist,26/01/2013,49100,4,3,Onsite,Active,Rasha Helmy
+EMP1779,Mahmoud Mahmoud,male,Marketing,Marketing Specialist,2013-11-24,"45,900",3,0.12,Hybrid,Active,Tamer Awad
+EMP1342,Dina Abdelrahman,F, Customer Support,Support Team Lead,2021-13-45,-22900,3,8,Hybrid,Terminated,WALID MAHER
+EMP1834,Sara Gamal,F,Data Analytics,Senior Data Analyst,2013-12-15,"€1,218",1,0%,In Office,Active,n/a
+EMP1877,  Youssef Smith  ,male,Operation,Procurement  Officer,2025-10-08,,1,3%,Remote,ACTIVE,Hossam Fathy
+EMP1852,Emma Mahmoud,F,Data Analytics,Data Engineer,23/11/2017,67100,5,None,hybrid, ,Hossam Fathy
+EMP1818,Amira Johnson,Female,operations,Operations Coordinator,26/04/2024,23600,2,0.07,On-site,Terminated,Tamer Awad
+EMP1450,Rania Adel,F,Marketing,Content Strategist ,19/03/2016,1065000,2,0.07,Hybrid ,Active,Ghada Ashraf
+EMP1145,John Morsi,M,Operations,Operations Coordinator,2024-05-02,N/A,5,0.08,On-site,Active,Marwa Lotfy
+EMP1082,olivia morsi,F,I.T.,Systems Administrator ,1970-01-01,30900,4,0.11,Onsite,Resigned,Sameh Rizk
+EMP1777,"Smith, Youssef",M,NA,-,02/02/2021,40500,1,N/A,Remote,Active,Linda Carter
+emp1087,Mostafa Adel,M ,Human Resources,Recruiter,12.12.2014,19100,3,15,Remote,Active,Peter Wilson
+EMP1722,Heba Brown,F,IT,Software Engineer,2020-10-28,53400,1,NULL,ONSITE,Resigned,Peter Wilson
+EMP1227,Mahmoud Smith,M,Customer Support,Support Agent,"January 20, 2020",28000,3,0.08,Onsite,Terminated,PETER WILSON
+EMP1360,  Nadine Adel  ,F,CUSTOMER SUPPORT, Customer Success Manager,NA,18800,Excellent,1.0 %,Onsite,Resigned,Sameh Rizk
+EMP1907,Sherif Hegazy,M ,it,Systems Administrator,2014-02-08,32000,11,0.16,onsite,Active,Noha Samir
+EMP1876,Hassan Morsi,M,Data Analytics,Data Engineer,12-Jan-19,"$1,803",3,5,Remote ,Active,Sameh  Rizk
+EMP1201,Sophia Adel,Female,Finance,Financial Analyst,09-23-2018,42900,4.0,0.0,Remote,Active, Adel Khairy 
+EMP1097,AHMED JOHNSON,Unknown,Finance,Finance Manager,"May 9, 2012",€869,2,0.1,Hybrid,ACTIVE,Dalia Nabil
+EMP1054,Daniel Farouk,Male,marketing,SEO ANALYST,06-05-2022,28000,4,0.13,Onsite,RESIGNED,Dalia Nabil
+EMP1848,Emma Abdelrahman,FEMALE,Analytics,Data Analyst,09-10-2020,NULL,5,0.03,Remote,NULL,Rasha Helmy
+EMP1417,  Ahmed Ibrahim  ,M,Customer Support,Support Team Lead,04-30-2020,€703,3,0.2,Remote,Active,Noha
+EMP1251,Laila Johnson,?,NULL,IT Support Specialist,"August 25, 2014","56,800",1,5,Onsite,active,Walid Maher
+EMP1587,"Khalil, Tarek",Male,Marketing,marketing specialist,2013-06-20,"$1,313",2,NA,Remote,Active,HOSSAM FATHY
+EMP1873,Tarek Zaki,Male,finance ,Finance Manager,2027-02-11,38200.00,3,0.15,Onsite,Active,Walid Maher
+EMP1663,Mohamed Taylor,Male, Customer Support,CUSTOMER SUCCESS MANAGER,2027-08-16,18400,3,0.15,Onsite,Resigned,Linda Carter
+emp1724,Aya Adel,Female,IT,IT Support Specialist ,2016-08-25,45900,3,2%,Hybrid,Active,MARWA LOTFY
+EMP1870,Hana Zaki,F,Data & Analytics,Senior Data Analyst,"January 15, 2021",69200,3,None,Remote,Active,Sameh Rizk
+EMP1422,John Elsayed,M ,Sales,Business Development Rep,04-Apr-16,31900,3,0.05, remote,Active,Adel
+EMP1645,"Mansour, Amr",Male,Information Technology,Software Engineer,02-17-2013,66900.00,3,0.2,remote,Terminated,Linda Carter
+EMP1743,David  Taylor,M,Sale,Sales Manager,2025/05/07,32200,GOOD,0.05,Onsite,ACTIVE,Walid Maher
+EMP1527,Emma Taylor,Female,Human Resorces,HR MANAGER,04-21-2016,19800,3,0.02,Hybrid,Active,PETER WILSON
+EMP1309,Karim Nasser,M,Operations,procurement officer,10-08-2024,38700,5.0,0.08,Onsite,Resigned, Sameh Rizk 
+EMP1386,Nour Hegazy,Unknown,marketing,Digital Marketing Manager,12-06-2021,44600.00,Needs Improvement,0.08,Onsite,Terminated,
+EMP1177,Mohamed Morsi,Male,sales,Business Development Rep,2018-11-18,NA,1.6,0.13,Hybrid,Active,WALID MAHER
+emp1439,Michael Abdelrahman,Male,Customer Support,Support Team Lead,2021/11/17,NULL,4.0,11%,Hybrid,Yes, Marwa Lotfy 
+EMP1503,Salma Morsi,Female, Customer Support,support team lead,23-Sep-16,20000,4.0,0,Hybrid,Active,
+EMP1720,David Abdelrahman,male,Finance,Finance Manager,2024-10-07,51300,,0.00,Hybrid,Active,Tamer
+EMP1789,Mona Elsayed,Female,Operations,Logistics Supervisor,"August 26, 2025",26300,3/5,20,Onsite,Resigned , Peter Wilson 
+EMP01247,Sara Hassan,F, Sales, Sales Executive,2017-11-17,25200,5,n/a,Hybrid,Active,marwa lotfy
+EMP1278,"Khelil, Amira",Female,Sale,BUSINESS DEVELOPMENT REP,2015-02-26,27600,2,8%,Onsite,active,Dalia
+EMP1339,mohamed morsi,M,hr,HR MANAGER,2021-13-45,1600000,2,7%,Hybrid,Active,hossam fathy
+EMP1134,Emma Mansour,Female,Human  Resources,Recruiter ,2013-07-07,24000,7,0.03,Hybrid ,ACTIVE,NOHA SAMIR
+EMP-1035,David  Gamal,M,Finance,Finance Manager,2012-12-29,"EGP 43,800",1,0.03,Onsite,Yes,Tamer Awad
+EMP1899,Ali Hassan,male,Customer Support,Helpdesk Technician,2019-11-23,16200,Poor,0.03,Onsite,Active,Sameh Rizk
+EMP1819,Michael Khalil,M,Marketing,n/a,"September 28, 2017",See contract,3,2,Hybrid,Active,Adel Khairy
+EMP1457,Mahmoud Adel,M,Fin.,Payroll Specialist,"January 8, 2014",30900,4,7,Hybrid,active,Dalia Nabil
+EMP1340,Dina Salem,F,Human  Resources,Recruiter,24/02/2022,388000,4,0.11,Hybrid,Active,Adel Khairy
+ EMP1221 ,ahmed smith,M,Sales,Account Manager,"June 21, 2017",31700,3,12,NA,Active,Rasha Helmy
+EMP1602,Fatma Zaki,Female,Human Resources,HR SPECIALIST,17.05.2017,$750,Needs Improvement,12,Hybrid,ACTIVE,GHADA ASHRAF
+EMP1550,Mahmoud Khalil,Male, Sales,Sales Executive,06/02/2019,33200,3,12,REMOTE,Active,Marwa Lotfy
+EMP1483,,F,Finance,financial analyst,01-Nov-25,31100,3,0.05,NA,Attrited, Noha Samir 
+EMP1074,Nour Zaki,Female,Information Technology,devops engineer,07-18-2018,46000.00,3,20,Onsite,Active,Peter Wilson
+EMP1726,Heba Mahmoud,FEMALE,Sales,Account Manager,25/10/2021,$773,4,7,Remote,Attrited,
+EMP1575,Rania Salem,Female,H.R.,HR Specialist ,11.05.2019,26500,7,20%,Hybrid,Current,Tamer Awad
+EMP1183,MOSTAFA TAYLOR,male,Information Technology,Systems Administrator,2021-06-05,"41,600",5,null,Onsite,Active,TAMER AWAD
+EMP1271,Tarek Morsi,M,Finance,finance manager,n/a,"48,100",5,0.0,remote,ACTIVE,Adel Khairy
+EMP1139,Mary Ali,F,SALES,Sales Manager,2018-08-18,"27,100",4,0.2,Remote,Active,Noha Samir
+EMP1047,Robert Salem,M,Human Resources,Talent Acquisition Lead,10.04.2025,$930,1,0.05,remote,Resigned,Sameh Rizk
+EMP1427,NOUR ZAKI,F,Operations,Procurement  Officer,30/07/2021,-,N/A,0.03,hybrid,Yes,Noha Samir
+EMP1861,Yasmin Hegazy,?,Human Resorces,Talent Acquisition Lead,2014-10-26,1,4,0.03,Remote,Active,Ghada Ashraf
+EMP1497,heba hegazy,F,sales,Sales Executive ,"July 1, 2017",n/a,4/5,3,N/A,Active,
+EMP1235,David  Hegazy,male,MARKETING,digital marketing manager,"March 13, 2022",43500,3,0%,In Office,Active,Rasha Helmy
+EMP1591,James Smith,M,MARKETING,Marketing Specialist,"September 14, 2024",36900,GOOD,8%,null,RESIGNED,Tamer Awad
+EMP01716,Rania Mahmoud,Female,Info Tech,software engineer,2024-05-26,-35400,4,27%,Remote,Active,Dalia Nabil
+EMP1783,  Hana Salem  ,F,Finance,Accountant,2018-01-15,"€1,887",4,NULL,Hybrid,Active,Tamer Awad
+EMP1344,Mahmoud Gamal,?,MARKETING,marketing specialist,31/05/2019,28600,5,0.0,Remote,Resigned ,LINDA CARTER
+EMP1662,KARIM GAMAL,M,Analytics,Data Analyst,2018-11-04,"EGP 68,000",0,20%,Remote,Active,NA
+EMP1018,Mohamed Brown,M, Operations,Operations Coordinator,29-Jul-17,22200,3,5%,Onsite,Active, Rasha Helmy 
+EMP1332,Nour Ibrahim,Female,IT,DevOps Engineer,02-24-2015,"EGP 59,500",4,0.20,Remote ,Active,Ghada Ashraf
+EMP1285,Youssef Hassan,Male,Finanse,Financial  Analyst,18/07/2018,2950000,3.0,0.02,ONSITE,Resigned,Rasha Helmy
+EMP1020,David Ibrahim,M,it, DevOps Engineer,2012/01/18,"74,100",3,20%,Onsite,Active,Marwa Lotfy
+EMP1336,Ali Brown,M,Operations,Operations Manager,26.02.2022,"EGP 35,400",2,7%,Hybrid,Active,Noha Samir
+EMP1897,Sherif  Ali,M,IT,Systems Administrator, ,42000.00,3,0.08,Onsite,Active, Walid Maher 
+EMP1590,Dina Soliman,F,SALES,Account Manager,2021-13-45,n/a,3,0.15,On-site,active,Dalia Nabil
+EMP1878,Sherif Hegazy,male,IT,systems administrator,2020-03-08,"EGP 32,800",3,0.12,Remote,Active,Marwa Lotfy
+EMP1656,"Mary
+Khalil",Female,finance ,Finance Manager,09-17-2018,"31,700",4,0.07,Hybrid,Active,Marwa Lotfy
+EMP1788,Nadine Gamal,FEMALE,null,IT Support Specialist,18-Mar-12,"52,800",10,0.07,Remote ,Active,Marwa Lotfy
+EMP1377,Emma Ali,F,IT,DevOps Engineer,2025-02-16,"EGP 38,000",4,20,Hybrid,Active,Walid Maher
+EMP1213,,Male,finance ,PAYROLL SPECIALIST,2019-01-17,28800.00,3/5,0.12,Onsite,Active,tamer awad
+EMP1711,Sophia Brown,F,Human  Resources,-,01/07/2023,"42,300",5,0.25,Remote,Active,Marwa Lotfy
+emp1831,Karim Smith,Male,IT,NULL,07/01/2022,54400,4,0.27,Remote ,Active,Adel Khairy
+EMP1857,Yasmin Mansour,F ,IT,software engineer,"March 7, 2015",TBD,3,150,Hybrid,NULL,Adel Khairy
+EMP1136,"Mostafa
+Nasser",M ,Human Resorces,HR  Manager,12-09-2012,23500,3,0.15,Hybrid,Active,Hossam Fathy
+EMP1700,Ali Elsayed,Unknown,IT,IT Support Specialist ,"June 8, 2024","37,800",Poor,3.0 %,Onsite,Left,Hossam Fathy
+EMP1577,  Nour Brown  ,Female,Customer Support,Support Agent,2014/09/03,14600,3/5,2%,Hybrid ,Resigned,Sameh Rizk
+EMP1772,Hassan Elsayed,M,Finance,Accountant,15/02/2020,44400,3,5,Onsite,Terminated ,Adel Khairy
+EMP1300,Ali Zaki,Male,data & analytics,Data Analyst,2012-03-13,"€1,454",2,3%,Hybrid,Resigned,Ghada Ashraf
+EMP1679,Daniel Salem,M,Customer Support,Helpdesk Technician ,2024-01-26,13400,GOOD,500,Hybrid, ,Tamer Awad
+EMP1504,Mahmoud Adel,M, Data & Analytics,Data Engineer,2027-02-19,Negotiable,5,13,Onsite,Active,Adel Khairy
+EMP1394,Amr Mansour,M,Finance,Finance Mgr,2022-07-28,57000,3,5.0 %,Onsite,Active,Adel Khairy
+EMP1900,Reem Taylor,Unknown,Operations,Operations Coordinator,24/11/2021,23700,2,10%,Hybrid,Resigned ,Ghada Ashraf
+EMP1703,Mohamed Abdelrahman,male,Finance,finance manager,2015-05-02,-32800,2,7,Remote,Resigned,Linda Carter
+EMP1021,hana nasser,Unknown,MARKETING,content strategist,24-Apr-13,31000,Good,0.12,Remote,Active,Rasha Helmy
+EMP1874,karim zaki,M,Human Resources,HR Specialist,NULL,-25900,3,0.02,In Office,Active,Sameh Rizk
+EMP1518,Khaled Elsayed,Male,Finance,financial analyst,2027-11-03,29300,4,0.11,In Office,Yes,Peter Wilson
+EMP1754,Omar Fahmy,M,SALES,Business Development Rep,,530000,3,8%,Onsite,Active,dalia nabil
+EMP1556,Emma Brown,,NULL,Operations Coordinator,20.05.2018,25000,3,0.2,Hybrid ,Active,Marwa Lotfy
+EMP1079,,M,Mktg,DIGITAL MARKETING MANAGER,TBD,32700,4,0.2,onsite,Active,rasha helmy
+EMP1347,Jana Zaki,Female,Human Resorces,HR Specialist ,2019-10-05,25700,5,None,Remote,ACTIVE,noha samir
+EMP1669,Youssef Ali,M,Information Technology,it support specialist,2015-03-25,NULL,4, ,ONSITE,Terminated,Tamer
+EMP1001,"Ahmed
+Elsayed",M,MARKETING,Content Strategist ,01-02-2017,22200,2/5,0.01,Hybrid,Active,Hossam Fathy
+EMP1334,  Khaled Adel  ,Male,Info Tech,DevOps Engineer,2027-03-28,46700,excellent,0.05,hybrid,Active,Peter
+EMP1746,Olivia Farouk,F,Finance,Payroll Specialist,22/09/2017,46200,7,0.16,Hybrid,Active,Tamer Awad
+EMP-1443,David Morsi,M,, ,06-02-2014,17600,10,20,n/a,Terminated, Peter Wilson 
+EMP1429,amira khalil,Female,Finance,Payroll Specialist,2024-05-04,54300,3,20%,Onsite,Terminated ,n/a
+EMP1368,Dina Said,F,IT,Systems Administrator,2020-02-15,49400,4,0.11,Onsite,Resigned,Marwa Lotfy
+EMP1840,Salma Taylor,F,IT,it support specialist,2014-01-23,"EGP 46,400",5,0.08,Hybrid, ,LINDA CARTER
+EMP1402,aya farouk,Female,IT,Software Engineer ,21/10/2014,54700,4,-,Remote,active,Dalia Nabil
+EMP1345,Robert Morsi,M ,MARKETING,SEO Analyst ,11-04-2024,30400,2,500,Hybrid,Active,Sameh Rizk
+EMP1106,James Morsi,M,Data & Analytics,Data Analyst,08/03/2015,"$1,966",5,0.03,hybrid,Active,Adel Khairy
+EMP01459,John  Gamal,male,it,Systems Administrator,2015-03-30,TBD,4,20,Onsite,Y,Rasha Helmy
+EMP1734,Sophia Morsi,Female,Information Technology,IT Support Specialist,07/12/2015,50700,excellent,0.20,Hybrid,Active,NOHA SAMIR
+EMP1267,Aya Farouk,F,Operations,Logistics Supervisor,"March 13, 2016",23800,3/5,0.05,Remote,Active,Linda Carter
+EMP1537,Daniel Hegazy,Male,data & analytics,Data  Engineer,2014-03-13,47200,0,0.0,Hybrid,Active,Ghada Ashraf
+ EMP1221 ,ahmed smith,M,Sales,Account Manager,"June 21, 2017",31700,3,12,NA,Active,Rasha Helmy
+EMP1027,Rania Abdelrahman,F,Finance,,2016-07-25,43000,4,0.27,ONSITE,N/A,Hossam Fathy
+EMP1083,Khaled Zaki,M,Marketting,SEO Analyst, ,33100,excellent,,Onsite,Active,Sameh Rizk
+EMP1085,Olivia Fahmy,F,Mktg,Marketing Specialist,2020-11-16,null,NA,0.0,Hybrid,Active,Walid Maher
+EMP1451,Tarek Morsi,Male,Human Resources,Recruiter,10-13-2013,"EGP 30,500",3,20%,Hybrid,Active,Sameh Rizk
+EMP1844,James Soliman,Male,Human Resources,hr specialist,2019-01-21,19200,3,12,Onsite,Terminated,Peter Wilson
+EMP1268,mostafa soliman,Male,Analytics,Data  Engineer,14/05/2013,-33900,3,15%,Remote ,Active,Peter Wilson
+EMP1088,Reem Hegazy,?,Marketing,N/A,06/10/2017,"€1,254",4.1,17%,Hybrid,Resigned,Dalia Nabil
+EMP1053,"Emma
+Mahmoud",F,operations,Operations Coordinator,"June 3, 2021",-36000,excellent,0.08,Hybrid,resigned,Rasha Helmy
+EMP1599,Nadine Mahmoud,F,FINANCE,Accountant,31/02/2020,32800.00,3,15%,Hybrid ,ACTIVE,Adel Khairy
+EMP1490,Olivia Morsi,F,MARKETING,SEO ANALYST,21/09/2019,47100,3,0.15,remote,Resigned ,Hossam Fathy
+EMP1854,Michael Adel,M ,Customer Service, Helpdesk Technician,2014/06/12,13500,4.0,20,Onsite,Active,Noha Samir
+EMP1658,Ibrahim Nasser,Male,customer support,Support Agent ,2020-04-13,$716,3,0.15,Work from Home,Active,TAMER AWAD
+EMP1782,Yasmin Said,F,Data Analytics,DATA ANALYST,01-May-24,40900,3/5,5,Onsite,Active,Walid
+EMP1820,Amira Salem,Female,-,Payroll Specialist,12.12.2016,32700,3,15,Remote,Active, Marwa Lotfy 
+EMP1110,Ali Fahmy,M,OPERATIONS,Operations Coordinator,"March 4, 2012",27800,Poor,0.05,Onsite ,Active ,Ghada Ashraf
+EMP1718,Laila Ali,FEMALE,IT,DevOps Engineer,09-22-2022,"EGP 55,400",10,0.08,REMOTE,Resigned,walid maher
+EMP1419,Emma Elsayed,F,Info Tech,IT  Support Specialist,19-Nov-12,452000,3/5,0.1,Hybrid,Active,Ghada Ashraf
+EMP1927,NOUR ADEL,FEMALE,-,NA,28/04/2015,29600,3,0.15,remote,Active,Hossam Fathy
+EMP1468,Mostafa Nasser,M,Human Resources, HR Specialist,2012-07-15,26000,4,11,Hybrid,Terminated,Adel Khairy
+EMP1821,Emma Said,F,Customer Support,support agent,2021-13-45,"EGP 15,100",2,3%,Remote,Active, Marwa Lotfy 
+EMP1594,Michael Adel,male,IT,Systems Administrator,17/05/2015,55600,Outstanding,20,Onsite,active,Dalia Nabil
+EMP1860,OMAR ELSAYED,M,IT,IT Support Specialist,05/02/2019,1290000,5,8%,Onsite,Resigned ,Dalia Nabil
+EMP1896,Dina Soliman,F,Sales,Sales Manager ,05-Sep-16,40600,4,16%,Onsite,Active,Tamer Awad
+EMP1604,Mary Zaki,Female,NULL,Data Analyst,22-Feb-18,"EGP 66,300",4,0.27,Onsite,Active,Noha Samir
+EMP1422,John Elseyed,M ,Sales,Business Development Rep,04-Apr-16,31900,3,0.05, remote,Active,Adel
+EMP1441,heba soliman,F,Human Resorces,Recruiter ,08/09/2016,Confidential,3,10,Hybrid,active,Marwa Lotfy
+EMP1445,Mary Soliman,Female,Data Analytics,Senior Data Analyst,"May 30, 2012",Confidential,3,0.1,Remote,Terminated,Peter Wilson
+EMP1529,mohamed zaki,Male,Operations,Operations Manager ,09-12-2016,"EGP 26,600",Needs Improvement,0.2,remote,Active,NA
+EMP1387,Olivia Hassan,Female, ,Support Agent,NA,13100,4,0.11,Hybrid ,Active,Noha Samir
+EMP1683,Laila Salem,F,-,Financial Analyst,06-19-2013,NULL,4,7%,Onsite,Resigned,ghada ashraf
+EMP1412,Tarek Mahmoud,M,it,software engineer,2023/01/26,NULL,null,0.2,onsite,Active,Hossam Fathy
+EMP1661,Michael Gamal,Male,marketing,Marketing Specialist,09-22-2023,450000,7,12%,Onsite,Active,Hossam Fathy
+EMP1626,Michael Hegazy,M,,Payroll Specialist,28/12/2021,51700,3,0.15,Remote,Active,Noha Samir
+EMP1748,Ali Abdelrahman,Unknown,Cust. Support,Support  Team Lead,14/09/2017,$533,N/A,5%,Remote,Active,Dalia
+EMP1758,Robert Ali,?,marketing,Content Strategist,2020-04-06,566000,4,0.27,Hybrid,Active,Ghada  Ashraf
+EMP1871,James Brown,M,Mktg,Content Strategist,03-26-2019,23700,2,-0.1,On-site,Active ,Linda Carter
+EMP1282,Omar Salem,Male,SALES,-,28/04/2025,50900,5,0,ONSITE,Terminated,Sameh Rizk
+EMP1218,Mary Taylor,Female,Sales ,Sales Executive,03-18-2014,26100,Average,-0.1,Onsite,Active ,Rasha Helmy
+EMP1467,  Reem Gamal  ,F,Operations,logistics supervisor,11/10/2025,29200,3,0.2,Onsite,RESIGNED,LINDA CARTER
+EMP1567,KARIM HASSAN,Male,Customer Support,customer success manager,2018/12/27,21800,2,13.0 %,Hybrid,Active,Noha  Samir
+EMP1564,Sherif Nasser,M,Information Technology,Software Engineer,06/06/2025,55900,3,0.12,Hybrid,Resigned,Walid Maher
+EMP1140,Mona Elsayed,F,operations,procurement officer,2018/02/27,"EGP 30,900",4,0%,,Active,ADEL KHAIRY
+EMP1281,"Mahmoud
+Adel",Male,sales,Sales Executive,N/A,18100,3,2,Remote,Active,Adel
+EMP1926,Mahmoud  Hegazy,M,Finance,Payroll Specialist,2022-10-10,NA,4,0.27,Onsite,Active,Adel Khairy
+EMP1603,Sophia Hassan,F,Data & Analytics,BI Developer,09-30-2018,34000,-,11%,Onsite,Current,Sameh Rizk
+EMP1607,Robert Morsi,male,Data & Analytics,BI Developer,15/02/2022,48100.00,4/5,0.13,Remote ,Active,Noha Samir
+EMP1781,youssef morsi,M,Human Resorces,HR Manager,,21400,3,0.08,Remote,Active,Ghada Ashraf
+EMP1915,Daniel Gamal,Male,Sales,NULL,27/11/2016,18900,5,0.13,HYBRID,Active,Adel Khairy
+EMP1005,Tarek Fahmy,M,,Account Manager,2027-01-05,28700 EGP,2.3,12,Remote,Active,ghada ashraf
+ EMP1901 ,  Dina Brown  ,F,Information Technology,IT Support Specialist,2023-11-17,49600,Average,0.02,hybrid,Active,Ghada Ashraf
+EMP1846,James Brown,Male,Customer Support,Support Agent,2027-12-08,14800 EGP,4,None,Hybrid,Active,Marwa Lotfy
+ EMP1563 ,John Adel,N/A, IT,IT Support Specialist,30/08/2015,29300,3/5,0.12,n/a,Active,peter wilson
+EMP1128,Heba Hegazy,FEMALE, IT,DevOps Engineer ,01-21-2014,"$2,293",3,0.2,Onsite,Resigned,Adel Khairy
+EMP1469,John Johnson,Male, Finance,Accountant,2016-07-06,43100, ,2,Onsite,active, Peter Wilson 
+EMP1265,HASSAN BROWN,Male,Operations,OPERATIONS COORDINATOR,22/01/2025,29700,5.0,0.03,REMOTE,N/A,GHADA ASHRAF
+EMP1046,Ibrahim Khalil,Male,N/A,SEO Analyst,2022-11-22,18300,3,15%,Hybrid,Active,Rasha Helmy
+EMP1337,Hassan Nasser,M,Marketing, Digital Marketing Manager,2014-12-22,46000,4,0.07,HYBRID,Active,TAMER AWAD
+EMP1415,sophia morsi,F,Marketing,Digital Marketing Manager,2015/07/23,"32,200",NULL,1%,Onsite,Active,Walid Maher
+EMP1482,Amr Mahmoud,M,Customer Service, Support Team Lead,31/01/2014,24000,n/a,33%,Remote,active,Tamer Awad
+EMP1099,Ibrahim Brown,M,Data & Analytics,Data  Analyst,2022-12-30,Confidential,2.5,0.02,onsite,Active,DALIA NABIL
+EMP1616,Mary Adel,F,I.T.,Software  Engineer,2019-02-12,53900,3,0.10,remote,Active,SAMEH RIZK
+EMP1331,EMMA KAMEL,F,Customer Support,support agent,09/03/2014,null,3,0.12,ONSITE,Resigned ,Walid Maher
+EMP1215,Amr Hassan,M,CUSTOMER SUPPORT,Support Team Lead,31/10/2021,NULL,4,0.03,ONSITE,Active,Sameh Rizk
+ EMP1335 ,James Farouk,M,IT,Software Engineer,08-Sep-20,51600,4,16,Hybrid,resigned,Adel Khairy
+EMP1291,  Nour Taylor  ,FEMALE,IT,SYSTEMS ADMINISTRATOR,2024-09-15,48800,4.0,0.03,remote,Active,dalia nabil
+EMP1433,,Male,Marketting,Marketing Specialist,03/12/2024,-,4,16,Onsite,Resigned,adel khairy
+EMP1895,Michael Salem,M,finance ,Financial Analyst,"October 1, 2013","25,100",3,8.0 %,Remote,Active,Rasha Helmy
+emp1318,Nour Ali,Unknown,customer support, Support Team Lead,"August 28, 2025",15400,3,0.08,Onsite,Active,walid maher
+EMP1438,Olivia Mahmoud,F,Sales,Business Development Rep ,2021-07-01,28300,2,0.08,Hybrid,Active,null
+EMP1940,  Sophia Abdelrahman  ,Female,Human Resources,HR Specialist ,2025-01-26,$870,5,17%,Hybrid ,Active,Noha Samir
+EMP1255,Tarek Hegazy,M,Human Resources,Talent Acquisition Lead,07-18-2013,0,4,150,ONSITE,active,RASHA HELMY
+EMP1009,Sherif Soliman,Male,Sales ,SALES EXECUTIVE,n/a,23600,2,10%,Hybrid,Active,Adel
+EMP1916,Nour Mansour,FEMALE,Marketing,digital marketing manager,2027-01-20,30700,4,0.16,Hybrid,Active,Ghada  Ashraf
+EMP1491,Jana Ibrahim,Female,Human Resorces,Recruiter,06-17-2014,35300,4,0.11,Onsite,ACTIVE,Adel Khairy
+EMP1279,HEBA HASSAN,Female,Marketing,Content Strategist,2017-08-06,33800,n/a,0.02,Hybrid,Active,Adel Khairy
+EMP1929,michael kamel,M,Analytics,Data Analyst,2015-11-30,55100,3,12,Onsite,Active,SAMEH RIZK
+EMP-1383,SALMA ZAKI,Female,Human Resources,HR Manager,12-Dec-13,"$1,450",4,0.16,Hybrid ,ACTIVE,linda carter
+EMP1925,Tarek Salem,M,Mktg,SEO Analyst,11-03-2025,See contract,2,0.0, remote,Active,Marwa Lotfy
+EMP1827,  Ahmed Khalil  ,M,Human Resources,NA,2021-07-31,24700,3,0.1,REMOTE,Resigned,tamer awad
+EMP1536,John Taylor,Male,Finance,financial analyst,2024-11-12,52500,3.0,0.0,Remote,Terminated,Marwa Lotfy
+EMP1710,Yesmin Fahmy,Female,Mktg,Content Strategist,19/07/2025,0,5,0.17,Remote,Active,Walid Maher
+EMP1573,Youssef Nasser,M,CUSTOMER SUPPORT,Customer Success Manager,"March 21, 2025",15200,Average,0.03,Remote,Resigned,Adel Khairy
+EMP1778,Hassan Morsi,M ,Sales,Account Manager,06-08-2025,"EGP 36,500",1,7%,Onsite,1,sameh rizk
+EMP1168,Sophia Johnson,Unknown,it,it support specialist,10.12.2012,39000,Average,16,Onsite,Active,marwa lotfy
+EMP1899,Ali Hassan,male,Customer Support,Helpdesk Technician,2019-11-23,16200,Poor,0.03,Onsite,Active,Sameh Rizk
+EMP1185,Jana Brown,F,Finance,Financial Analyst ,05-01-2022,33200,3,2.0 %,Remote,RESIGNED,ADEL KHAIRY
+EMP1023,James Abdelrahman,M, Human Resources,HR Specialist,27/05/2021,29800 EGP,3,0.12,Onsite, ,Marwa Lotfy
+EMP1853,Amr Hassan,M,IT,Software Engineer,09/07/2018,41700,3,0.02,Remote ,,Rasha Helmy
+EMP1841,Tarek Brown,M,it,software engineer,2022-07-04,"44,900",4,20%,Onsite,active,NOHA SAMIR
+EMP1349,mona fahmy,F,Finance,Finance Manager,11/07/2023,25400,2,0,Hybrid,Active,Tamer
+EMP1210,"Elsayed, Sara",?,Finance,Financial Analyst,15-Jul-20,28600,3,0.10,Onsite,Active,Sameh Rizk
+EMP1276,daniel zaki,M,Cust. Support,Customer Success Manager,28/11/2015,22000,Needs Improvement,12,Remote,Active,Sameh Rizk
+EMP1461,Robert  Soliman,Male,Finance,FINANCIAL ANALYST,2025/03/16,42100 EGP,3,0.20,Remote,Active,Hossam Fathy
+EMP1022,Mohamed Hegazy,M,SALES,Account Manager,15-Jul-13,33700,4,0.11,Onsite,Active,linda carter
+EMP1352,Mary Hassan,F,Data and Analytics,Data Analyst,2023-12-30,26600,4,0.03,Hybrid,Active,Marwa
+EMP1338,Nour Johnson,F,Customer Support,HELPDESK TECHNICIAN,2023/12/22,€496,4,0%,hybrid,Active,ADEL KHAIRY
+EMP1568,Mostafa Hassan,Male,Sale,Account Manager,1970-01-01,"EGP 42,300",2,0.05,-,Active,Sameh Rizk
+EMP1137,Mostafa Johnson,M,Human  Resources,RECRUITER,02-16-2018,$666,3,0.15,Hybrid,Active,adel khairy
+EMP1636,Ibrahim  Taylor,M, Human Resources,HR Specialist,TBD,,4,27.0 %,In Office,Active,Rasha Helmy
+EMP1411,John Hassan,M,it,Software Engineer,2023-12-31,26700,5,0.17,ONSITE,1,Rasha Helmy
+EMP1181,Mona Adel,Female,null,DevOps Engineer,2022-03-31,"EGP 48,000",3,0.1,Hybrid,Active,Walid
+EMP1576,Salma Salem,F,Data & Analytics,BI Developer,2021-08-06,38500,2,13,Hybrid,Active,Hossam Fathy
+EMP1745,Nadine Brown,FEMALE,Data & Analytics,Data Engineer,"May 14, 2020","44,900",3,n/a,Onsite,Resigned,Dalia Nabil
+ EMP1256 ,Michael Nasser,Male,Marketing,Digital Marketing Manager ,10/06/2017,"28,600",3/5,20,Remote,Active,Peter Wilson
+EMP1292,Jana Johnson,F,Analytics,BI Developer,03-Aug-20,"EGP 55,000",3,20,Remote,Active,Adel Khairy
+EMP1012,Michael Farouk,male,Human Resorces,Recruiter,12-16-2022,16400,Needs Improvement,17,NA,Active,Linda Carter
+EMP1295,Mary Mansour,Female,Analytics,Data Analyst,19-Mar-16,"€1,421",5,0.25,Hybrid,Active,Peter Wilson
+EMP1832,Hana Mahmoud,FEMALE,Ops,Logistics Supervisor ,29-Jan-16,Confidential,NULL,0.2,Onsite ,Active,Adel
+EMP1371,Mostafa Mahmoud,M,Fin.,PAYROLL SPECIALIST,TBD,"EGP 61,700",4.5,7,remote,Resigned,Linda Carter
+EMP1828,Nour Soliman,Female,IT,software engineer,2017-01-13,32100,,0.2,Remote,Active,Dalia Nabil
+EMP1795,RANIA SOLIMAN,FEMALE,Marketing,Digital Marketing Manager ,TBD,15900,excellent,20,remote,Left,Tamer Awad
+EMP1446,mona zaki,F,marketing,SEO Analyst,2012-08-29,43100,,0.13,Hybrid ,Active,Adel Khairy
+EMP1520,"Jana
+Said",Female,Finance,Accountant,2012-10-29,0,3.0,0.0 %,onsite,RESIGNED,Linda Carter
+EMP1039,Sara Khalil,,MARKETING,Content Strategist,19/06/2016,"EGP 22,400",1,0.07,Hybrid,Quit,dalia nabil
+EMP1750,Olivia Fahmy,F,Analytics,Data Analyst,2014-06-14,54200 EGP,4,16,Remote ,Active,Ghada Ashraf
+EMP1261,Hassan Said,M,Sale,Account Manager,2014-05-15,23900,3,0.15,Remote,Active,Ghada Ashraf
+ EMP1627 ,Daniel Zaki,Male,Data & Analytics,data analyst,27/11/2012,-49400,Good,0.13,Hybrid,Active,null
+EMP1447,Omar Elsayed,Male,Data & Analytics,Senior Data Analyst,2021-05-11,"40,400",2.0,NULL,Hybrid,Active,Peter Wilson
+EMP1710,Yasmin Fahmy,Female,Mktg,Content Strategist,19/07/2025,0,5,0.17,Remote,Active,Walid Maher
+emp1540,Reem Ibrahim,Female,marketing,SEO Analyst ,"January 19, 2018",33900,4,11,Hybrid,Active,NOHA SAMIR
+EMP1756,Nadine Smith,Unknown,Data and Analytics, BI Developer,"April 25, 2020",56200 EGP,3,0.12,Remote ,NA,tamer awad
+EMP1105,Daniel Salem,Unknown,Human Resorces,Recruiter,25/08/2012,"21,200",4/5,13%, ,Active, Sameh Rizk 
+EMP1380,Mahmoud  Brown,M,H.R.,HR Specialist,05-Apr-15,26100,4,3%,Remote,Active,Noha Samir
+EMP1484,Heba  Soliman,F,Human Resources,N/A,29/08/2022,-19700,N/A,0.05,Onsite,Active,Linda Carter
+EMP1214,Olivia Khalil,Female,Operations,Procurement Officer,"April 15, 2018",35800,7,0.02,Hybrid,Active,Peter Wilson
+EMP1264,Jana Elsayed,F,Fin.,Accountant,13.05.2022,26200,4,3,Remote ,Active,-
+EMP1244,Mary Said,F,Finance,Finance Manager,21/11/2013,30800,4,0.13,HYBRID,Active,Tamer Awad
+EMP1236,Sara Salem,Female,Data & Analytics,Senior Data Analyst,2021-08-20,"$2,120",3,12%,Onsite,active, Linda Carter 
+EMP1620,Youssef Johnson,Male,sales,Account Manager,16/05/2018,24300,2,0.07,hybrid,Resigned,Linda Carter
+EMP1552,Hana Adel,F,operations, Logistics Supervisor,2012-02-05,43100,3.0,12,Hybrid,NULL,Rasha Helmy
+EMP1530,Mahmoud Hassan,M,Cust. Support,Support Agent,2013-08-03,26000,2.8,None,Onsite ,Active,Tamer Awad
+EMP1691,Sophi@ Brown,F,sales,Business Development Rep,2027-03-26,42700,4,0%,Onsite,Active,Adel Khairy
+EMP1916,NOUR MANSOUR,FEMALE,Marketing,digital marketing manager,2027-01-20,30700,4,0.16,Hybrid,Active,Ghada  Ashraf
+EMP1826,Amr Kamel,M,Marketing,NULL,06-22-2012,37700,2,7,Remote,Active,Adel Khairy
+EMP1207,Aya Farouk,F,Data & Analytics,Data Analyst,2025-11-15,42200,3,2%,Remote,Active,Adel Khairy
+EMP1196,David Gamal,Male,NA,PAYROLL SPECIALIST,"May 7, 2024",-41900,Poor,13,Onsite,Fired, Tamer Awad 
+EMP-1420,Amr Johnson,M,Ops,Procurement Officer,2018-03-05,37700,3,0.05,Remote,Active,Rasha Helmy
+EMP1277,Rania Elsayed,F,Marketting,Content Strategist,26/12/2015,34800,3.5,25.0 %,Hybrid,1,Linda Carter
+EMP-1193,Robert  Kamel,Male,FINANCE,Payroll Specialist,05-14-2017,NA,4,20%,Onsite,Active,NOHA SAMIR
+EMP1763,Karim Salem,Unknown,Customer Support,Support Agent,"June 19, 2019","EGP 25,400",5,3,Hybrid,1,Marwa Lotfy
+EMP1525,"Ahmed
+Hassan",Male,Info Tech, Software Engineer,"April 25, 2025",63700.00,N/A,0.2,,Active,Sameh Rizk
+EMP1182,Hassan Gamal,?,Sales,Sales  Executive,2027-02-03,27900,2,0,Remote ,Terminated,Rasha Helmy
+EMP1690,Karim Ibrahim,M,Customer Support,Support  Agent,2018-10-05,"20,500",3,0.02,Hybrid,Active,Hossam Fathy
+emp1435,mohamed morsi,Unknown,Data & Analytics,Data Engineer,07/05/2025,51700,2,0.1,N/A,Resigned,SAMEH RIZK
+EMP1388,Emma Hegazy,F,hr,Recruiter,2017-07-26,23100,3,NA,Remote,Active,Sameh Rizk
+EMP1003,Mary Mansour,F,IT,Systems Administrator,-,32200,3,12%,Onsite,Active,HOSSAM FATHY
+EMP1302,Olivia Ali,Female,Human  Resources,Recruiter,"August 4, 2024",$986,4,13,Hybrid ,Active,Dalia Nabil
+EMP1153,"Rania
+Adel",F,Sales,Sales Executive,18/07/2015,29900,3/5,8,ONSITE,Active ,NA
+EMP1880,Reem Brown,Female,N/A,Finance Manager ,"November 17, 2015",29500,4.0,13,Onsite,Active,Linda Carter
+EMP01647,Nour Said,FEMALE,Operations,Operations Manager,02/02/2015,Confidential,n/a,0.15,Hybrid ,Active,Rasha Helmy
+EMP1670,Mohamed Abdelrahman,M,Operations,Logistics Supervisor,1970-01-01,32800,3,0.02,onsite,active,Noha Samir
+EMP1288,Reem Taylor,F,Customer Support,Support Team Lead,2022-09-06,16600,3,0.00,Hybrid,Active,Peter Wilson
+EMP1130,Hana Said,Female,HR, Recruiter,"August 6, 2022",-30700,2,0.13,Onsite,ACTIVE,Dalia Nabil
+EMP1313,Laila Mahmoud,Female,H.R.,Recruiter,07-10-2018,25900,3,0.12,Onsite,Resigned,Sameh Rizk
+EMP1814,"Mostafa
+Ibrahim",Male,hr,HR  Manager,TBD,26600,3,0.02,Remote,Active,PETER WILSON
+EMP1803,Amira Elsayed,F,H.R.,TALENT ACQUISITION LEAD,08/10/2022,23100,2.4,0.15,Remote,Active,Marwa Lotfy
+emp1237,James Soliman,M,Operations,Operations Coordinator,2013-01-11,19900.00,4,0.27,Remote,Active,Sameh Rizk
+EMP1813,Daniel Mahmoud,Unknown,Customer Support,Helpdesk Technician,N/A,27200,3,0.0,remote,Current,Marwa Lotfy
+EMP1637,Hassan Fahmy,M,Data & Analytics,Data Analyst,06-27-2019,"27,000",4,-0.1,Onsite,RESIGNED,Marwa Lotfy
+EMP1856,Olivia Ibrahim,Female,Data & Analytics,Data Analyst,2020-02-09,61600,NA,13%,Remote,Y,Hossam Fathy
+EMP1017,Youssef Ali,M ,Data & Analytics,bi developer,2021-07-01,45800,Average,0.0,Hybrid,active,Tamer Awad
+EMP1694,Karim Fahmy,M ,Data & Analytics,BI Developer,2018-12-24,"EGP 52,100",3,5,Remote,Active,Linda Carter
+EMP1624,Amr Abdelrahman,M,Data & Analytics,Data Analyst,12-11-2020,40900,3,0.15,remote,Active , Ghada Ashraf 
+EMP1197,Heba Farouk,?,Operations,Logistics Supervisor,2015/02/20,33000.00,3,0%,Hybrid,Active,DALIA NABIL
+emp1773,Mohamed Ali,Male,Ops,PROCUREMENT OFFICER,2016-01-11,"41,300",2,8%,Hybrid,Active,Sameh Rizk
+EMP1802,Hana Ali,F,Sales,SALES EXECUTIVE,30/10/2014,23600,3,8%,Remote,Active,Noha Samir
+EMP1555,Ahmed M@hmoud,M,Customer Support,Support Agent,06-24-2023,"EGP 17,700",3,0.0,Hybrid,Active,Sameh Rizk
+EMP1843,omar nasser,?,human resources,Recruiter,03-17-2016,27600,4,0.0,Remote ,active,Linda Carter
+EMP1641,Amira Kamel,Female,customer support,Support Team Lead,31.07.2018,22300,3.0,15,,Active,Noha Samir
+EMP1067,Heba Ali,?,Customer Support,Customer Success Manager,01-10-2021,27600,3,0.2,Onsite,Active,Hossam Fathy
+EMP1855,"Smith, John",Male,Customer Support,Support Team Lead ,06/09/2022,0,3,1.5,Onsite,active,Ghada Ashraf
+EMP1429,amira khalil,Female,Finance,Payroll Specialist,2024-05-04,54300,3,20%,Onsite,Terminated ,n/a
+EMP1257,Karim Hassan,male,Data & Analytics,DATA ANALYST,23/03/2017,-50400,Needs Improvement,0.0,Onsite,Active,Tamer Awad
+EMP1583,HEBA SMITH,Female,NULL,Data Engineer,2022-04-23,Confidential,2/5,NULL,hybrid,Active,Adel Khairy
+EMP1377,Emme Ali,F,IT,DevOps Engineer,2025-02-16,"EGP 38,000",4,20,Hybrid,Active,Walid Maher
+EMP1175,Aya  Hegazy,Female,operations,Operations Coordinator,12-27-2020,31600.00,2,3,Onsite,Active,Ghada Ashraf
+EMP1551,John Johnson,Unknown, IT,it support specialist,21.01.2022,"47,100",2,7,Remote,resigned,Adel Khairy
+EMP1238,Heba Hassan,F,Data & Analytics,senior data analyst,2027-07-05, ,3,10,Remote,Active,Walid Maher
+EMP1240,Ahmed Nasser,Unknown,customer support, ,2014-12-23,20300 EGP,3,0.2,Remote,Active,Noha Samir
+EMP1356,,F ,Info Tech,Systems  Administrator,16/02/2016,"36,900",,11.0 %,REMOTE,Active, Linda Carter 
+EMP1584,Mostafa Kamel,M,Data Analytics,Data Engineer,15.06.2014,,-,0.2,ONSITE,Y,Sameh Rizk
+EMP1172,Mahmoud Taylor,Unknown,Information Technology,software engineer,2020-11-26,57700,2,0.07,Remote,Active,Linda Carter
+EMP1794,Mona Taylor,F,Customer Support,Helpdesk Technician,2015-10-28,0,2.0,0.05,Hybrid,Resigned,n/a
+EMP1178,Amira Khalil,F,Finance,Financial  Analyst,22/09/2022,28100,4,16%,Onsite,Active,Rasha Helmy
+EMP1615,Ahmed Mansour,Male,Data & Analytics,BI Developer,07/11/2020,55700.00,2,0%,Hybrid ,Active,Sameh Rizk
+EMP1434,Nour Khalil,F,Human Resources,Talent Acquisition Lead,19/03/2013,-23400,1,2,Onsite,Active , Ghada Ashraf 
+EMP1680,"Johnson, Nour",Female,data & analytics,BI Developer ,03.09.2020,-38100,4,0.0 %,Remote,ACTIVE,Ghada Ashraf
+EMP1598,Emma  Morsi,F,Sales,Business Development Rep ,"February 25, 2015",25600,3, ,Hybrid,Active,LINDA CARTER
+EMP1444,John Soliman,M ,Sale, Account Manager,2016-06-17,"31,400",3,0%,Remote,Active,Peter Wilson
+EMP1391,Amira Hassan,Unknown,hr,Talent Acquisition Lead,"April 28, 2020",29000,-,10,Onsite,Active,Peter Wilson
+EMP1729,robert hassan,M,human resources,talent acquisition lead,2016-07-10,38100,3,None,Remote,Active,Adel Khairy
+EMP1392,sophia khalil,Female,IT,SOFTWARE ENGINEER,"October 16, 2023",58300,3,0.00,HYBRID,Active,Tamer Awad
+EMP1492,Sophia Brown,,Data & Analytics,Data Engineer,23/03/2024,39400.00,2,3%,Remote,Active, Noha Samir 
+EMP1248,Aya Kamel,F ,Analytics,Data Analyst,13/01/2024,"50,300",2,0.01,Onsite,Active,GHADA ASHRAF
+EMP1179,Tarek Morsi,male,Sales,Business Development Rep,05/11/2023,36800,2/5,0.01,Remote,Resigned,Peter Wilson
+EMP1650,Omar Smith,M,Ops,Procurement Officer,2015-09-08,"26,600",3,500,HYBRID,Resigned,Sameh Rizk
+EMP01037,Daniel Morsi,M,Data & Analytics,null,TBD,51500,3,NA,Onsite,Active,Adel Khairy
+EMP1180,James Salem,M,it,Systems Administrator,11/05/2019,null,3,0.08,Hybrid,ACTIVE,DALIA NABIL
+EMP1608,Dina Mahmoud,Female,Data & Analytics,BI Developer,2016/01/30,45300,6,8%,Remote,Terminated, Peter Wilson 
+EMP1592,Reem Fahmy,F,data & analytics, BI Developer,2016-06-27,"EGP 45,900",GOOD,-0.1,hybrid,Y,SAMEH RIZK
+EMP1768,ali kamel,M,CUSTOMER SUPPORT,support team lead,07.02.2023,16500,5,0.0,Onsite,Current, Marwa Lotfy 
+EMP1186,Tarek Nasser,M,Sales,Sales Executive,"April 27, 2025","19,000",,0,remote,Active,Adel Khairy
+EMP1274,Amira Nasser,F,Info Tech,IT Support Specialist,2015/12/24,"66,200",4,0.16,Remote,Active,linda carter
+EMP1632,LAILA NASSER,F,IT,Software Engineer,2025-07-19,38200,4,0.2,Hybrid,Active,adel khairy
+EMP-1009,Sherif Soliman,Male,Sales ,SALES EXECUTIVE,n/a,23600,2,10%,Hybrid,Active,Adel
+EMP1393,Khaled Ali,M,Customer Support,Customer Success Manager,09.03.2012,11300,3,2,Onsite,Active,Walid Maher
+EMP1326,John Hegazy,Male,Sales,Business Development Rep ,29/07/2017,"30,900",4,0.2,Remote,Resigned,Peter Wilson
+EMP1205,  Sophia Elsayed  ,FEMALE, IT, Software Engineer,26.03.2023,55500,3,0.02,Onsite,Active,Dalia Nabil
+EMP1659,Heba Kamel,FEMALE,Customer Support,helpdesk technician,2015-08-27,"14,600",2,0.13,Remote,n/a,Peter
+EMP1028,daniel mansour,M,HR,HR  Specialist,2019-06-25,-32600,Poor,13%,n/a,Yes,Peter Wilson
+EMP1073,Ahmed Z@ki,M,Fin.,financial analyst,12-20-2018,"38,600",3,0.02,Remote,TERMINATED,Dalia Nabil
+emp1799,"Morsi, Khaled",M ,customer support,Support Team Lead,2015/02/19,"17,200",3,12,Hybrid,Active,Ghada Ashraf
+EMP1842,Dina Mansour,,Sales ,Sales Executive ,29/09/2013,28300,0,0.16,Remote,Active,Sameh Rizk
+EMP1924,Tarek Nasser,N/A,Sale,Business Development Rep,2012-07-20,"$1,376",3,0.00,Remote,NULL,Rasha Helmy
+EMP1684,Dina Morsi,F,Human Resorces,Recruiter ,"July 24, 2024",36100 EGP,1,0.05,HYBRID,Active,Tamer Awad
+EMP1078,Ibrahim Ibrahim,Male,IT,IT Support Specialist ,02/04/2014,1256000,3,20,Remote,Active,Adel Khairy
+ EMP1881 ,Laila Nasser,F,Customer Support,Helpdesk Technician,2022-01-02,"18,000",4/5,0.16,Hybrid,1,Adel Khairy
+EMP1395,Emma Brown,F ,Marketing,SEO Analyst,,1,5,0.13,Remote,Active,Ghada Ashraf
+EMP1184,Michael Ali,Male,I.T.,DevOps Engineer,11-Nov-23,33300.00,2.4,0%,Remote,Terminated,Rasha Helmy
+EMP1845,John Brown,Male,Ops,Logistics Supervisor,03-08-2014,TBD,5,3,Hybrid,Resigned,Sameh  Rizk
+EMP1932,Youssef Morsi,Unknown,Sales ,Business Development Rep,07.09.2022,-27500,3,NULL,Remote ,NULL, Sameh Rizk 
+ EMP1521 ,Tarek Kamel,M,it,Software Engineer ,12/11/2015,50600,5,0.03,Onsite,Yes,Linda Carter
+EMP1058,Aya Elsayed,F,NA,Operations Manager ,06/03/2022,N/A,3,2,Hybrid,Active,NULL
+EMP1639,  Daniel Gamal  ,M,operations,Operations Coordinator,2018-01-03,-38700,3,0.2,Remote ,Active,Tamer  Awad
+EMP1649,Salma Said,Female,Data & Analytics,Data Engineer,"March 7, 2021",68700,5,0.2,Remote,Active,Hossam Fathy
+EMP1701,David Zaki,Male,Sales ,Sales  Manager,2016-09-18,NULL,3,12,Hybrid,Active,Peter
+EMP1096,Hana  Abdelrahman,Female,Human Resources,Recruiter,"March 31, 2015",42100,3,0.05,Remote,Active,HOSSAM FATHY
+EMP1333,Youssef Brown,M,Finance,Payroll Specialist,2016-04-10,44100 EGP,2,0.10, ,Resigned,Tamer Awad
+EMP1859,Nadine Salem,Female,IT,DevOps Engineer,15-Dec-19,65700,3,0,Hybrid,Resigned ,Linda Carter
+EMP1308,Mona Zaki,Female,SALES,Business Development Rep ,"May 12, 2016","31,300",4,20%,Hybrid,Y,HOSSAM FATHY
+EMP1138,Laila  Soliman,FEMALE,Customer Support, Customer Success Manager,2023-08-24,16200,2,0.1,Remote,active,SAMEH RIZK
+EMP1652,David Adel,Male,FINANCE,Payroll Specialist,2019-09-29,51800,-1,0.2,Remote,NULL,DALIA NABIL
+EMP1851,James Soliman,Unknown,Human Resources,Recruiter,06-Jun-18,24900,4,7.0 %,Onsite,active,Linda Carter
+EMP1319,Mohamed Salem,M,Customer Support,Support  Team Lead,2022-10-12,"16,900",1,0.01,Remote,Resigned, Tamer Awad 
+EMP1328,Sherif Khalil,M,data & analytics,Data Engineer,"April 9, 2017","33,400",3,-5,Remote,Resigned,RASHA HELMY
+EMP1040,Aya Zaki,F,-,Payroll Specialist,"February 1, 2023",34500,excellent,0.0 %,Work from Home,Active,Ghada Ashraf
+EMP1479,Ahmed Abdelrahman,male,Sales,Account Manager,02/03/2024,28000,3,0.05,Hybrid,Resigned,Linda Carter
+EMP1198,AHMED TAYLOR,Male,IT,Systems Administrator,10/07/2013,53700,,0.07,Onsite,Active,Tamer Awad
+EMP1919,Heba Hassan,Female,Human Resources,Talent Acquisition Lead,N/A,32200,4,0.13,Remote,Active,Noha Samir
